@@ -35,7 +35,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2588937</xmin><ymin>1212341</ymin><xmax>2648016</xmax><ymax>1262223</ymax></extent>
+      <extent><xmin>2569693</xmin><ymin>1207739</ymin><xmax>2667007</xmax><ymax>1268412</ymax></extent>
       <id>geoharvester_historische-karten-baaderkarte-1838-39-raster_3</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.agi.walkerkarte&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Walkerkarte (Historische Karte) (SO)</layername>

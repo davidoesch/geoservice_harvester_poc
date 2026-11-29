@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Aufbauten",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Uferverbauung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Luzern",
     "layer": "0",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "chantiers",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Pully (SIGIP)",
     "layer": "chantiers",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Aufbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Aufbauten",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Einzelbäume",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "esri:Einzelbäume",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Einzelbäume K5",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_einzelbaeume_k5",
     "offerings": [
@@ -267,7 +267,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0609_giszhpub_gis_einzelbaeume_2018_f",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0608_giszhpub_gis_einzelbaeume_2022_f",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -296,10 +296,10 @@
     ]
    },
    "properties": {
-    "title": "Einzelbäume (609.1)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Einzelbäume (608.1)",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0609_giszhpub_gis_einzelbaeume_2018_f",
+    "layer": "ms:ogd-0608_giszhpub_gis_einzelbaeume_2022_f",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Klimakarte Lufttemperatur 4h",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Lufttemperatur [C]",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "klima_analysekarten_2020_lufttemperatur_raster",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Lufttemperatur [C] (2030)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "KL_Lufttemperatur_2030",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ],
       [
-       8.051,
-       47.062
+       8.329,
+       47.02
       ],
       [
-       8.051,
-       47.513
+       8.329,
+       47.563
       ],
       [
-       7.326,
-       47.513
+       7.04,
+       47.563
       ],
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Lufttemperatur Tag Ist 2020",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte.luftemperatur_14uhr_ist",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Klimakarte Lufttemperatur 4h",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a250a.klimakarte_temperatur_4h",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Lufttemperatur 14 Uhr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_klimaanalyse_lufttemperatur_14",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Lufttemperatur Tag [°C], 14 Uhr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "tag-lufttemperatur-2024-a",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Landwertzone 1",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Landwertzone: innerhalb Bauzone",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "6",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Landwertzonen ab 2025",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.landwertzonen-2025",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.493,
+       46.59
       ],
       [
-       8.952,
-       46.531
+       8.926,
+       46.59
       ],
       [
-       8.952,
-       46.989
+       8.926,
+       46.988
       ],
       [
-       8.412,
-       46.989
+       8.493,
+       46.988
       ],
       [
-       8.412,
-       46.531
+       8.493,
+       46.59
       ]
      ]
     ]
    },
    "properties": {
     "title": "Landwertzonen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "grenzen:landwertzonen",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Landwertzone 1",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_landwertzone_1",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Gewässer, Hochwasserschutz- und Revitalisierungsprojekte Kt",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 14 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Renaturierung Gewässer - Ausgangslage",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zug",
     "layer": "rp_ta_renaturierung_gewaesser_stadt_zug",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "geodienste.ch WMS Planung der Revitalisierungen von Fliessgewässern",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "revitalisierung_fliessgewaesser_v1_2",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Priorisierung von Revitaliserierungen an Fliessgewässern",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_alg_priofg",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Gewässer, Hochwasserschutz- und Revitalisierungsprojekte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.gewaesser.991.0.gewaesser_hochwasserschutz_und_revitalisierungsprojekte_kt",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Gewässer, Hochwasserschutz- und Revitalisierungsprojekte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.gewaesser.991.0.gewaesser_hochwasserschutz_und_revitalisierungsprojekte_kt",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Wasserbaukonzept Revitalisierung Gewässer",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "wasserbaukonzept_revitalisierung_gewaesser",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Gewässerrevitalisierung - strategische Planung (Flächen)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.inlandwaters.revitalisierung-strategische-planung-flaechen",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Planification de la revitalisation des cours d'eau",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Jura",
     "layer": "ju.env_06_09",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Sanierungspflicht Wasserfassungen (Strategische Planung 2014)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.sanierung-wasserkraft-sanierungspflicht-wasserfassungen",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Sanierungspflicht Wasserfassungen (Strategische Planung 2014)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.sanierung-wasserkraft-sanierungspflicht-wasserfassungen",
     "offerings": [
@@ -524,30 +524,30 @@
      [
       [
        7.367,
-       47.071
+       47.073
       ],
       [
-       8.037,
-       47.071
+       8.032,
+       47.073
       ],
       [
-       8.037,
-       47.497
-      ],
-      [
-       7.367,
-       47.497
+       8.032,
+       47.495
       ],
       [
        7.367,
-       47.071
+       47.495
+      ],
+      [
+       7.367,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Revitalisierung Fliessgewässer",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.fliessgewaesser_revitalisierung",
     "offerings": [
@@ -597,7 +597,7 @@
    },
    "properties": {
     "title": "Revitalisierung Gewässer: Bauwerke ohne Absturz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a026b.revitalisierung_gewaesser.oekomorphologie.bauwerk.ohne_absturz",
     "offerings": [
@@ -647,7 +647,7 @@
    },
    "properties": {
     "title": "[CH-191.1] Pianificazione rivitalizzazioni corsi d'acqua - Soglie",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Tessin",
     "layer": "ch_191_1_v1_1_soglie",
     "offerings": [
@@ -697,7 +697,7 @@
    },
    "properties": {
     "title": "Gewässerökologie: Revitalisierungsplanung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "AwelWBRevitZHWMS",
     "offerings": [

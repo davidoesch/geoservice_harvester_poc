@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Kataster belasteter Standorte",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 16 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Verfügbarkeit des ÖREB-Katasters",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.swisstopo-vd.stand-oerebkataster",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Altkataster",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Fürstentum Liechtenstein",
     "layer": "li.abi.altkataster",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "geodienste.ch WMS Kataster der belasteten Standorte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "kataster_belasteter_standorte_v1_5",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Kataster der belasteten Standorte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.umwelt_naturschutz.252.0.kataster_der_belasteten_standorte_kt",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Kataster der belasteten Standorte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.umwelt_naturschutz.252.0.kataster_der_belasteten_standorte_kt",
     "offerings": [
@@ -274,30 +274,30 @@
      [
       [
        6.86,
-       46.323
+       46.324
       ],
       [
-       8.469,
-       46.323
+       8.468,
+       46.324
       ],
       [
-       8.469,
-       47.347
-      ],
-      [
-       6.86,
-       47.347
+       8.468,
+       47.346
       ],
       [
        6.86,
-       46.323
+       47.346
+      ],
+      [
+       6.86,
+       46.324
       ]
      ]
     ]
    },
    "properties": {
     "title": "Stand einer Gemeinde im ÖREB-Kataster",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "OEREBSTA_THEMEN_VW_36423",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Kataster belasteter Standorte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "kbs_kataster_standorte",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Kataster der belasteten Standorte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Kataster der belasteten Standorte",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "ÖREB-Kataster: Waldabstandslinien",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.planning.oereb_waldabstandslinien",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Kataster belasteter Standorte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Kataster_belasteter_Standorte_",
     "offerings": [
@@ -547,7 +547,7 @@
    },
    "properties": {
     "title": "E_Grundstueckskataster",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "E_Grundstueckskataster",
     "offerings": [
@@ -597,7 +597,7 @@
    },
    "properties": {
     "title": "ÖREB-Kataster V2_0",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.oereb",
     "offerings": [
@@ -647,7 +647,7 @@
    },
    "properties": {
     "title": "Schutzraumkataster",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a082a.schutzbauten",
     "offerings": [
@@ -697,7 +697,7 @@
    },
    "properties": {
     "title": "Laermemissionskataster",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Laermemissionskataster",
     "offerings": [
@@ -747,7 +747,7 @@
    },
    "properties": {
     "title": "Kanton ZG, Kataster belastete Standorte (WMS/WFS)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg.kbs",
     "offerings": [
@@ -797,7 +797,7 @@
    },
    "properties": {
     "title": "ÖREB-Kataster WMS",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "OerebKatasterZHWMS",
     "offerings": [

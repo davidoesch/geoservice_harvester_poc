@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Nächtliche Windgeschwindigkeit in 2 m über Grund, 2060",
-  "updated": "2026-11-20T16:13:33+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "climat_vent_nuit_vitesse",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Lausanne",
     "layer": "climat_vent_nuit_vitesse",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Nächtliche Windgeschwindigkeit in 2 m über Grund, 2060",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "KLIMAMOD_TWG60N_14453",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "cl209_p0_nuit_vitesse_vents",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Neuenburg",
     "layer": "cl209_p0_nuit_vitesse_vents",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "klimamodell_nacht_windgeschwindigkeit.tif",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "klimamodell_nacht_windgeschwindigkeit.tif",
     "offerings": [
@@ -223,31 +223,31 @@
     "coordinates": [
      [
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ],
       [
-       8.051,
-       47.062
+       8.329,
+       47.02
       ],
       [
-       8.051,
-       47.513
+       8.329,
+       47.563
       ],
       [
-       7.326,
-       47.513
+       7.04,
+       47.563
       ],
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Windgeschwindigkeit Nacht Zukunft 2060",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte.windgeschwindigkeit_4uhr_zukunft",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Windgeschwindigkeit Nacht [m/s], 4 Uhr",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "nacht-windgeschwindigkeit-2024-a",
     "offerings": [

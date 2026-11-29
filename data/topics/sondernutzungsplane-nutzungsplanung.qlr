@@ -8,16 +8,17 @@
       <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_3" name="Sondernutzungspläne (AG)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch_ag_geo_are_dnpsnp_01&amp;styles&amp;url=https://wms.geo.ag.ch/public/ows" providerKey="wms"/>
       <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_4" name="Sondernutzungspläne Gde (AI)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.geoportal.raumplanung_grundstueckskataster.75.0.sondernutzungsplaene_gde&amp;styles&amp;url=https://www.geoportal.ch/services/wms/ktai" providerKey="wms"/>
       <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_5" name="Sondernutzungspläne Gde Kt AR (AR)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.geoportal.raumplanung_grundstueckskataster.3274.0.sondernutzungsplaene_gde_kt_ar&amp;styles&amp;url=https://www.geoportal.ch/services/wms/ktar" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_6" name="Nutzungsplanung Gevierte (BL)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=np_bauzonen&amp;styles&amp;url=https://geowms.bl.ch/" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_7" name="Nutzungsplanung Glarus überlagernde Festlegung (GL)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.gl.planning.np-1632_ueberlagernde-festlegung&amp;styles&amp;url=https://map.geo.gl.ch/ows/mainmap" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_8" name="Zusatzinformationen zur Nutzungsplanung (GR)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=Zusatzinformationen_Nutzungsplanung&amp;styles&amp;url=https://wms.geo.gr.ch/nutzungsplanung_kommunal" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_9" name="Nutzungsplanung Bauzone (SH)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sh.bauland.bauzone&amp;styles&amp;url=https://wms.geo.sh.ch/wms" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_10" name="Sondernutzungspläne (Nutzungsplanung) (SO)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.arp.nutzungsplanung.sondernutzungsplaene&amp;styles&amp;url=https://geo.so.ch/api/wms" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_11" name="Sondernutzungsplanung, Einsiedeln (SZ)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.sz.a202a.sondernutzungsplanung.einsiedeln&amp;styles&amp;url=https://map.geo.sz.ch/mapserv_proxy" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_12" name="[AC-065a.1] Disponibilità piani di utilizzazione (TI)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ac_065a_1_v1_0_disponibilita_piani_utilizzazione&amp;styles&amp;url=https://wms.geo.ti.ch/service" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_13" name="Plan der gemeindlichen Nutzungsplanung (UR)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=oereb:plan_der_gemeindlichen_nutzungsplanung&amp;styles&amp;url=https://geo.ur.ch/wms" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_14" name="Nutzungsplanung (ZG)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=zg_nutzungsplanung&amp;styles&amp;url=https://services.geo.zg.ch/ows/nutzungsplanung" providerKey="wms"/>
-      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_15" name="Sondernutzungsplanung (ZH)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sondernutzungsplanung&amp;styles&amp;url=https://wms.zh.ch/TBALaermuebersichtRPZHWMS" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_6" name="Überlagernde Sondernutzungsplanung (BE)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=geodb.nupla_uefl_sn&amp;styles&amp;url=https://oerebservice.apps.be.ch/cgi-bin/mapserv.fcgi?map=oereb_de" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_7" name="Nutzungsplanung Gevierte (BL)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=np_bauzonen&amp;styles&amp;url=https://geowms.bl.ch/" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_8" name="Nutzungsplanung Glarus überlagernde Festlegung (GL)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.gl.planning.np-1632_ueberlagernde-festlegung&amp;styles&amp;url=https://map.geo.gl.ch/ows/mainmap" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_9" name="Zusatzinformationen zur Nutzungsplanung (GR)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=Zusatzinformationen_Nutzungsplanung&amp;styles&amp;url=https://wms.geo.gr.ch/nutzungsplanung_kommunal" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_10" name="Nutzungsplanung Bauzone (SH)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sh.bauland.bauzone&amp;styles&amp;url=https://wms.geo.sh.ch/wms" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_11" name="Sondernutzungspläne (Nutzungsplanung) (SO)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.arp.nutzungsplanung.sondernutzungsplaene&amp;styles&amp;url=https://geo.so.ch/api/wms" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_12" name="Sondernutzungsplanung, Einsiedeln (SZ)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.sz.a202a.sondernutzungsplanung.einsiedeln&amp;styles&amp;url=https://map.geo.sz.ch/mapserv_proxy" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_13" name="[AC-065a.1] Disponibilità piani di utilizzazione (TI)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ac_065a_1_v1_0_disponibilita_piani_utilizzazione&amp;styles&amp;url=https://wms.geo.ti.ch/service" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_14" name="Plan der gemeindlichen Nutzungsplanung (UR)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=oereb:plan_der_gemeindlichen_nutzungsplanung&amp;styles&amp;url=https://geo.ur.ch/wms" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_15" name="Nutzungsplanung (ZG)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=zg_nutzungsplanung&amp;styles&amp;url=https://services.geo.zg.ch/ows/nutzungsplanung" providerKey="wms"/>
+      <layer-tree-layer expanded="0" checked="Qt::Checked" id="geoharvester_sondernutzungsplane-nutzungsplanung_16" name="Sondernutzungsplanung (ZH)" source="contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sondernutzungsplanung&amp;styles&amp;url=https://wms.zh.ch/TBALaermuebersichtRPZHWMS" providerKey="wms"/>
     </layer-tree-group>
   </layer-tree-group>
   <maplayers>
@@ -70,8 +71,16 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2589971</xmin><ymin>1239800</ymin><xmax>2644979</xmax><ymax>1275208</ymax></extent>
+      <extent><xmin>2549268</xmin><ymin>1120498</ymin><xmax>2688987</xmax><ymax>1248242</ymax></extent>
       <id>geoharvester_sondernutzungsplane-nutzungsplanung_6</id>
+      <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=geodb.nupla_uefl_sn&amp;styles&amp;url=https://oerebservice.apps.be.ch/cgi-bin/mapserv.fcgi?map=oereb_de</datasource>
+      <layername>Überlagernde Sondernutzungsplanung (BE)</layername>
+      <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
+      <provider>wms</provider>
+    </maplayer>
+    <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
+      <extent><xmin>2589971</xmin><ymin>1239800</ymin><xmax>2644979</xmax><ymax>1275208</ymax></extent>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_7</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=np_bauzonen&amp;styles&amp;url=https://geowms.bl.ch/</datasource>
       <layername>Nutzungsplanung Gevierte (BL)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -79,7 +88,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2710887</xmin><ymin>1207802</ymin><xmax>2727973</xmax><ymax>1216151</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_7</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_8</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.gl.planning.np-1632_ueberlagernde-festlegung&amp;styles&amp;url=https://map.geo.gl.ch/ows/mainmap</datasource>
       <layername>Nutzungsplanung Glarus überlagernde Festlegung (GL)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -87,7 +96,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2692906</xmin><ymin>1110768</ymin><xmax>2833730</xmax><ymax>1218695</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_8</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_9</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=Zusatzinformationen_Nutzungsplanung&amp;styles&amp;url=https://wms.geo.gr.ch/nutzungsplanung_kommunal</datasource>
       <layername>Zusatzinformationen zur Nutzungsplanung (GR)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -95,7 +104,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2674076</xmin><ymin>1268830</ymin><xmax>2707994</xmax><ymax>1294932</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_9</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_10</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sh.bauland.bauzone&amp;styles&amp;url=https://wms.geo.sh.ch/wms</datasource>
       <layername>Nutzungsplanung Bauzone (SH)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -103,7 +112,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2593496</xmin><ymin>1213669</ymin><xmax>2644785</xmax><ymax>1261085</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_10</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_11</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.arp.nutzungsplanung.sondernutzungsplaene&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Sondernutzungspläne (Nutzungsplanung) (SO)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -111,7 +120,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2669090</xmin><ymin>1192274</ymin><xmax>2722081</xmax><ymax>1233040</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_11</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_12</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.sz.a202a.sondernutzungsplanung.einsiedeln&amp;styles&amp;url=https://map.geo.sz.ch/mapserv_proxy</datasource>
       <layername>Sondernutzungsplanung, Einsiedeln (SZ)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -119,7 +128,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2638831</xmin><ymin>1047146</ymin><xmax>2764773</xmax><ymax>1190141</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_12</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_13</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ac_065a_1_v1_0_disponibilita_piani_utilizzazione&amp;styles&amp;url=https://wms.geo.ti.ch/service</datasource>
       <layername>[AC-065a.1] Disponibilità piani di utilizzazione (TI)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -127,7 +136,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2485000</xmin><ymin>1075000</ymin><xmax>2834000</xmax><ymax>1296000</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_13</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_14</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=oereb:plan_der_gemeindlichen_nutzungsplanung&amp;styles&amp;url=https://geo.ur.ch/wms</datasource>
       <layername>Plan der gemeindlichen Nutzungsplanung (UR)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -135,7 +144,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2670007</xmin><ymin>1211630</ymin><xmax>2697960</xmax><ymax>1235373</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_14</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_15</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=zg_nutzungsplanung&amp;styles&amp;url=https://services.geo.zg.ch/ows/nutzungsplanung</datasource>
       <layername>Nutzungsplanung (ZG)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>
@@ -143,7 +152,7 @@
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
       <extent><xmin>2654491</xmin><ymin>1221474</ymin><xmax>2720011</xmax><ymax>1300949</ymax></extent>
-      <id>geoharvester_sondernutzungsplane-nutzungsplanung_15</id>
+      <id>geoharvester_sondernutzungsplane-nutzungsplanung_16</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=sondernutzungsplanung&amp;styles&amp;url=https://wms.zh.ch/TBALaermuebersichtRPZHWMS</datasource>
       <layername>Sondernutzungsplanung (ZH)</layername>
       <srs><spatialrefsys><proj4>+proj=somerc +lat_0=46.9524055555556 +lon_0=7.43958333333333 +k_0=1 +x_0=2600000 +y_0=1200000 +ellps=bessel +towgs84=674.374,15.056,405.346,0,0,0,0 +units=m +no_defs</proj4><srid>2056</srid><authid>EPSG:2056</authid><description>CH1903+ / LV95</description><projectionacronym>somerc</projectionacronym><ellipsoidacronym>EPSG:7004</ellipsoidacronym><geographicflag>false</geographicflag></spatialrefsys></srs>

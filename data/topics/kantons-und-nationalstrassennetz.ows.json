@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Kantons- und Nationalstrassennetz",
-  "updated": "2026-11-20T16:13:33+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 2 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Kantons- und Nationalstrassennetz",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_avk_sn0ksnetz_01",
     "offerings": [
@@ -67,7 +67,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_giszhpub_fj_wtk_achsen_national_2009_f",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_giszhpub_fj_wtk_achsen_national_f",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -96,10 +96,10 @@
     ]
    },
    "properties": {
-    "title": "Nationale Ausbreitungsachsen 2009 (293.20)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "title": "Nationale Ausbreitungsachsen (293.1)",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_national_2009_f",
+    "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_national_f",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

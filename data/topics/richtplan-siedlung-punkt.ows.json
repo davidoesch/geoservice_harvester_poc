@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Richtplan Siedlung Punkt",
-  "updated": "2026-11-20T16:13:33+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Richtplan Richtplaninhalt Natur und Landschaft Punkte",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "richtplan_richtplaninhalt_natur_und_landschaft_punkte",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Richtplanvorhaben (punktbezogen)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_are_rp11pntall3_01",
     "offerings": [
@@ -121,7 +121,7 @@
    "geometry": null,
    "properties": {
     "title": "Richtplan Ausgangslage Grundkarte",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "RP_Grundkarte",
     "offerings": [
@@ -171,7 +171,7 @@
    },
    "properties": {
     "title": "Schleppschlauch-Obligatorium",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Schleppschlauch_Obligatorium_",
     "offerings": [
@@ -195,7 +195,7 @@
    "geometry": null,
    "properties": {
     "title": "Abbaustellen_Richtplan",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "Abbaustellen_Richtplan",
     "offerings": [
@@ -245,7 +245,7 @@
    },
    "properties": {
     "title": "Richtplan Siedlung Punkt",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.richtplan.siedlung.punkt",
     "offerings": [
@@ -271,31 +271,31 @@
     "coordinates": [
      [
       [
-       5.853,
-       45.761
+       5.911,
+       45.803
       ],
       [
-       10.647,
-       45.761
+       10.531,
+       45.803
       ],
       [
-       10.647,
-       47.829
+       10.531,
+       47.788
       ],
       [
-       5.853,
-       47.829
+       5.911,
+       47.788
       ],
       [
-       5.853,
-       45.761
+       5.911,
+       45.803
       ]
      ]
     ]
    },
    "properties": {
     "title": "Richtplan Ausgangslage (Richtplan)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.arp.richtplan.bestehend",
     "offerings": [
@@ -345,7 +345,7 @@
    },
    "properties": {
     "title": "Schleppschlauchpflicht",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a198a.schleppschlauchpflicht.flaeche",
     "offerings": [
@@ -395,7 +395,7 @@
    },
    "properties": {
     "title": "schleppschlauchobligatorium",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "schleppschlauchobligatorium",
     "offerings": [

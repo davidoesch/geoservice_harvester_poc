@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Höhenkurven",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Höhenkurven Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.hoehen.124.0.hoehenkurven_kt",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Höhenkurven Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.hoehen.124.0.hoehenkurven_kt",
     "offerings": [
@@ -121,7 +121,7 @@
    "geometry": null,
    "properties": {
     "title": "Höhenkurven",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "MOPUBE_HOHK_VW_3318",
     "offerings": [
@@ -171,7 +171,7 @@
    },
    "properties": {
     "title": "Höhenkurven",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.elevation.hoehenkurven",
     "offerings": [
@@ -221,7 +221,7 @@
    },
    "properties": {
     "title": "Höhenkurven 1 m",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.hoehen.hoehenkurven_1m",
     "offerings": [
@@ -247,31 +247,31 @@
     "coordinates": [
      [
       [
-       7.331,
-       47.063
+       7.332,
+       47.067
       ],
       [
-       8.046,
-       47.063
+       8.036,
+       47.067
       ],
       [
-       8.046,
-       47.512
+       8.036,
+       47.509
       ],
       [
-       7.331,
-       47.512
+       7.332,
+       47.509
       ],
       [
-       7.331,
-       47.063
+       7.332,
+       47.067
       ]
      ]
     ]
    },
    "properties": {
     "title": "Höhenkurven 1m",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.lidar.hoehenkurven",
     "offerings": [
@@ -321,7 +321,7 @@
    },
    "properties": {
     "title": "Höhenkurven",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a153a.isohypsen",
     "offerings": [
@@ -371,7 +371,7 @@
    },
    "properties": {
     "title": "Höhenkurven",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "hoehenkurven",
     "offerings": [
@@ -421,7 +421,7 @@
    },
    "properties": {
     "title": "Höhenkurve 50m",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg.hk_50m",
     "offerings": [

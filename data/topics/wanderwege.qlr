@@ -63,7 +63,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2489940</xmin><ymin>1073700</ymin><xmax>2727861</xmax><ymax>1270417</ymax></extent>
+      <extent><xmin>2493461</xmin><ymin>1074971</ymin><xmax>2723826</xmax><ymax>1268997</ymax></extent>
       <id>geoharvester_wanderwege_6</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.arp.wanderwege_mit_sperrungen_umleitungen&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Wanderwege (SO)</layername>

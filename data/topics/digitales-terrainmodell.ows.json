@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Digitales Terrainmodell",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 2 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Digitales Terrainmodell (TIN)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Digitales Terrainmodell (TIN)",
     "offerings": [
@@ -73,31 +73,31 @@
     "coordinates": [
      [
       [
-       7.296,
-       47.056
+       7.04,
+       47.02
       ],
       [
-       8.059,
-       47.056
+       8.329,
+       47.02
       ],
       [
-       8.059,
-       47.573
+       8.329,
+       47.563
       ],
       [
-       7.296,
-       47.573
+       7.04,
+       47.563
       ],
       [
-       7.296,
-       47.056
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Digitales Terrainmodell",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.lidar.dtm",
     "offerings": [

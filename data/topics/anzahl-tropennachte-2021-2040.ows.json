@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Anzahl Tropennächte, 2021 - 2040",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 10 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "UHI Nacht",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "UHI Nacht",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Planhinweiskarte Nacht Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.atmosphaere_luft_klima.3156.0.planhinweiskarte_nacht_kt",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "ÖV-Einzugsgebiete Nachtlinie",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "OEVTP_EZG_VW_16205",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "ÖV-Nachtnetz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "ÖV-Nachtnetz",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Gebäude über Grenzwert Nacht",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Gebaeude_ueber_Grenzwert_nachts_2013",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Bestehender Zustand: Abendspitzenstunde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "2",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "NUITSTROPICALES_P0",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Neuenburg",
     "layer": "NUITSTROPICALES_P0",
     "offerings": [
@@ -373,31 +373,31 @@
     "coordinates": [
      [
       [
-       7.33,
-       47.063
+       7.04,
+       47.02
       ],
       [
-       8.051,
-       47.063
+       8.329,
+       47.02
       ],
       [
-       8.051,
-       47.513
+       8.329,
+       47.563
       ],
       [
-       7.33,
-       47.513
+       7.04,
+       47.563
       ],
       [
-       7.33,
-       47.063
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Planungshinweiskarte Nacht 2020",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte.planungshinweiskarte_nacht_2020",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Nachtsituation 4 Uhr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_nachtsituation_4_uhr",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Anzahl Tropennächte, 2021 - 2040",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "periode1-tropennaechte",
     "offerings": [

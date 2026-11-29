@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Biodiversitätsförderflächen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "biodiversite",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Pully (SIGIP)",
     "layer": "biodiversite",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "geodienste.ch WMS Biodiversitätsförderflächen Qualitätsstufe II und Vernetzung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "lwb_biodiversitaetsfoerderflaechen_v2_0",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Biodiversitätsförderfläche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_al_BFF",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Lage in Schutzgebiet (Biodiversitätsbreite)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "GEWRAG_SOHLBR_VW_12934",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Biodiversitätsförderflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Biodiversitaetsfoerderflaechen",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Biodiversitätsförderflächen (BFF) Qualität II",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "3",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Biodiversitätsförderflächen Qualitätsstufe II und Vernetzung 2023",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a119a.bff_qualitaet",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Biodiversitätsförderflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Biodiversitaetsfoerderflaechen",
     "offerings": [
@@ -423,31 +423,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       7.815,
+       46.173
       ],
       [
-       8.952,
-       46.531
+       9.071,
+       46.173
       ],
       [
-       8.952,
-       46.989
+       9.071,
+       47.302
       ],
       [
-       8.412,
-       46.989
+       7.815,
+       47.302
       ],
       [
-       8.412,
-       46.531
+       7.815,
+       46.173
       ]
      ]
     ]
    },
    "properties": {
     "title": "Biodiversitätsförderflächen der Qualitätsstufe I",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "landwirtschaft:biodiversitaetsfoerderflaechen_q1",
     "offerings": [

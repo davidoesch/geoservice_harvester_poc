@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Klima Analysekarten (2020)",
-  "updated": "2026-11-20T16:13:33+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 11 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "climat",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Pully (SIGIP)",
     "layer": "climat",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Klimaanalyse: Überwärmung Strassenraum",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_alg_KKWaermebelVerk",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Klima Analysekarten (2020)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "klima_analysekarten_2020_group",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Klimaanalyse 2030 Tag (14 Uhr)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Klimaanalyse 2030 Tag (14 Uhr)",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "klimaanalyse_gruenflaechen.tif",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "klimaanalyse_gruenflaechen.tif",
     "offerings": [
@@ -273,31 +273,31 @@
     "coordinates": [
      [
       [
-       7.325,
-       47.06
+       7.04,
+       47.02
       ],
       [
-       8.056,
-       47.06
+       8.329,
+       47.02
       ],
       [
-       8.056,
-       47.515
+       8.329,
+       47.563
       ],
       [
-       7.325,
-       47.515
+       7.04,
+       47.563
       ],
       [
-       7.325,
-       47.06
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Klimaanalysekarte Tag 2020",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte_tag_2020",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Klimakarte",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a250a.klimakarte",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Klimakarten",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "klimakarten",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Klimakarte Bewertungskarte Tag",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "umwelt:klimakarte_bewertungskarte_tag",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Klimaanalyse",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_klimaanalyse",
     "offerings": [
@@ -547,7 +547,7 @@
    },
    "properties": {
     "title": "Klimamodell: Klimaanalysekarte Tag",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "AwelLHKlimaanalyseTagZHWMS",
     "offerings": [

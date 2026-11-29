@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Emissionen alle Linien",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 8 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Emissionskataster Luftschadstoffe und Treibhausgase",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Emissionskataster Luftschadstoffe und Treibhausgase",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Immissionskataster IST-Zustand",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_ATB_SV0ImmissionKa",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Emissionskataster Bahnlärm SBB festgelegte Emissionen (BAV) 2020",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "laerm_bahnemissionskataster_bav_2020",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       7.338,
-       47.071
+       7.339,
+       47.073
       ],
       [
-       8.038,
-       47.071
+       8.033,
+       47.073
       ],
       [
-       8.038,
-       47.505
+       8.033,
+       47.503
       ],
       [
-       7.338,
-       47.505
+       7.339,
+       47.503
       ],
       [
-       7.338,
-       47.071
+       7.339,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Emissionskataster Ekat 2005",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.ekat2005",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Emissionen Feinstaub 2030",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Emissionen_PM10_2030",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Strassenverkehrslärm Emissionen Tag (IST)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "umwelt:strassenlaerm_emissionen_tag_ist",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Emissionen alle Linien",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_emissionen_alle_linien",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Emissionen Istzustand (547.1)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "ms:ogd-0547_tba_fals_strl_emissionsabschnitt_ist_l",
     "offerings": [

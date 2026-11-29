@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Neophyten",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Neophytenstandorte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.wald_flora_fauna.173.0.neophytenstandorte_kt",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Neophytenstandorte Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.wald_flora_fauna.173.0.neophytenstandorte_kt",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Neophytenverbreitung 2006",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "NK_2006_Verbreitung_outline",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       7.237,
-       47.0
+       7.239,
+       47.002
       ],
       [
-       8.177,
-       47.0
+       8.169,
+       47.002
       ],
       [
-       8.177,
-       47.547
+       8.169,
+       47.545
       ],
       [
-       7.237,
-       47.547
+       7.239,
+       47.545
       ],
       [
-       7.237,
-       47.0
+       7.239,
+       47.002
       ]
      ]
     ]
    },
    "properties": {
     "title": "Neophyten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.neophyten_infoflora",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Neophyten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "umwelt:afu_infoflora_neophyten",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Neophytenverbreitung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "NeophytenZHWMS",
     "offerings": [

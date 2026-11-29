@@ -27,7 +27,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2594863</xmin><ymin>1213778</ymin><xmax>2645082</xmax><ymax>1261644</ymax></extent>
+      <extent><xmin>2594940</xmin><ymin>1214001</ymin><xmax>2644707</xmax><ymax>1261418</ymax></extent>
       <id>geoharvester_ereigniskataster-naturgefahren_2</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.naturereigniskataster&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Ereigniskataster Naturgefahren (SO)</layername>

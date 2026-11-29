@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Agglomerationsprogramm Massnahmen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Agglomerationsprogramme: Massnahmen (Punkte)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_avk_aggloPoints",
     "offerings": [
@@ -74,30 +74,30 @@
      [
       [
        7.363,
-       47.147
+       47.149
       ],
       [
-       8.055,
-       47.147
+       8.051,
+       47.149
       ],
       [
-       8.055,
-       47.499
-      ],
-      [
-       7.363,
-       47.499
+       8.051,
+       47.497
       ],
       [
        7.363,
-       47.147
+       47.497
+      ],
+      [
+       7.363,
+       47.149
       ]
      ]
     ]
    },
    "properties": {
     "title": "Massnahmen 1. Generation (Agglomerationsprogramme)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.arp.agglomerationsprogramme.massnahmen_1g",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Agglomerationsprogramm Massnahmen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "raumplanung:are_agglopgrogramm_massnahmen",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Historische Karten, Baaderkarte 1838/39 (Raster)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 5 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Historische Karten, Baaderkarte 1838/39 (Raster)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "historische_karten_baaderkarte_1838_39",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Historische Nutzungskarten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Historische Nutzungskarten",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Kanton Graubünden, Historische Karten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "WMS_Historische_Karten",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       7.293,
-       47.062
+       7.04,
+       47.02
       ],
       [
-       8.076,
-       47.062
+       8.329,
+       47.02
       ],
       [
-       8.076,
-       47.509
+       8.329,
+       47.563
       ],
       [
-       7.293,
-       47.509
+       7.04,
+       47.563
       ],
       [
-       7.293,
-       47.062
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Walkerkarte (Historische Karte)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.walkerkarte",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Historische Karten Kanton Zürich",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "HistKartenZHWMS",
     "offerings": [

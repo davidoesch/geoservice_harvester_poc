@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "CH116 Kataster der belasteten Standorte",
-  "updated": "2026-11-20T16:13:33+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Kataster der belasteten Standorte (CH116, 114.2)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.kataster-belasteter-standorte",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Kataster der belasteten Standorte (CH116, 114.2)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.kataster-belasteter-standorte",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.496,
+       46.585
       ],
       [
-       8.952,
-       46.531
+       8.932,
+       46.585
       ],
       [
-       8.952,
-       46.989
+       8.932,
+       46.981
       ],
       [
-       8.412,
-       46.989
+       8.496,
+       46.981
       ],
       [
-       8.412,
-       46.531
+       8.496,
+       46.585
       ]
      ]
     ]
    },
    "properties": {
     "title": "CH116 Kataster der belasteten Standorte",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "oereb:ch116_kataster_der_belasteten_standorte",
     "offerings": [

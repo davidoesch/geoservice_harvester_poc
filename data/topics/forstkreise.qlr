@@ -37,7 +37,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2592432</xmin><ymin>1213336</ymin><xmax>2645082</xmax><ymax>1261644</ymax></extent>
+      <extent><xmin>2592509</xmin><ymin>1213559</ymin><xmax>2644782</xmax><ymax>1261530</ymax></extent>
       <id>geoharvester_forstkreise_3</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.awjf.forstreviere.forstkreis_forstreviere&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Forstkreis und Forstreviere (SO)</layername>

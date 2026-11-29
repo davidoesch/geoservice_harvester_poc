@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Kaltluftabfluss Nacht",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Nächtliche Kaltluftvolumenstromdichte, 2060",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "KLIMAMOD_KVS60N_14704",
     "offerings": [
@@ -73,31 +73,31 @@
     "coordinates": [
      [
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ],
       [
-       8.051,
-       47.062
+       8.329,
+       47.02
       ],
       [
-       8.051,
-       47.513
+       8.329,
+       47.563
       ],
       [
-       7.326,
-       47.513
+       7.04,
+       47.563
       ],
       [
-       7.326,
-       47.062
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Kaltluftproduktionsrate Nacht Zukunft 2060",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte.kaltluftproduktionsrate_4uhr_zukunft",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Kaltluftabfluss Nacht",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a250a.kaltabfluss_nacht",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Kaltluftvolumenstrom Nacht [m³/(s*m)], 4 Uhr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "nacht-kaltluftvolumenstrom-2024-a",
     "offerings": [

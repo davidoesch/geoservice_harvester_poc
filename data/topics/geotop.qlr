@@ -43,7 +43,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2592663</xmin><ymin>1215560</ymin><xmax>2644950</xmax><ymax>1259196</ymax></extent>
+      <extent><xmin>2592739</xmin><ymin>1215671</ymin><xmax>2644574</xmax><ymax>1259082</ymax></extent>
       <id>geoharvester_geotop_4</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.geotope&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Geotope (SO)</layername>

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Hydrantenplan Gde",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Hydrantenstandorte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Hydrantenstandorte",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Wasser: Hydrant",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "wasser_hydrant",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Hydrantenplan Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.ver_entsorgung_kommunikation.666.0.hydrantenplan_gde",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Hydrantenplan Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.ver_entsorgung_kommunikation.666.0.hydrantenplan_gde",
     "offerings": [
@@ -224,14 +224,14 @@
      [
       [
        7.364,
-       47.146
+       47.147
       ],
       [
-       7.867,
-       47.146
+       7.864,
+       47.147
       ],
       [
-       7.867,
+       7.864,
        47.497
       ],
       [
@@ -240,14 +240,14 @@
       ],
       [
        7.364,
-       47.146
+       47.147
       ]
      ]
     ]
    },
    "properties": {
     "title": "Hydranten Wasser",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.leitungskataster.wasser.hydranten",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Wasser Hydrant",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "leitungen:was_hydrant",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "vd.borne_hydrante",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Waadt",
     "layer": "vd.borne_hydrante",
     "offerings": [

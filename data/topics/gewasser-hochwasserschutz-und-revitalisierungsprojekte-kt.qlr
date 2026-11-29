@@ -100,7 +100,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2594559</xmin><ymin>1213334</ymin><xmax>2645088</xmax><ymax>1260865</ymax></extent>
+      <extent><xmin>2594559</xmin><ymin>1213556</ymin><xmax>2644713</xmax><ymax>1260640</ymax></extent>
       <id>geoharvester_gewasser-hochwasserschutz-und-revitalisierungsprojekte-kt_10</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.fliessgewaesser_revitalisierung&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Revitalisierung Fliessgewässer (SO)</layername>

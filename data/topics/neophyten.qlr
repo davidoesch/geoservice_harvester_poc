@@ -36,7 +36,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2584665</xmin><ymin>1205458</ymin><xmax>2655585</xmax><ymax>1266514</ymax></extent>
+      <extent><xmin>2584817</xmin><ymin>1205680</ymin><xmax>2654985</xmax><ymax>1266286</ymax></extent>
       <id>geoharvester_neophyten_3</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.neophyten_infoflora&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Neophyten (SO)</layername>

@@ -72,7 +72,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2591748</xmin><ymin>1212448</ymin><xmax>2646129</xmax><ymax>1262652</ymax></extent>
+      <extent><xmin>2569693</xmin><ymin>1207739</ymin><xmax>2667007</xmax><ymax>1268412</ymax></extent>
       <id>geoharvester_anzahl-tropennachte-2021-2040_7</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.klimaanalysekarte.planungshinweiskarte_nacht_2020&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Planungshinweiskarte Nacht 2020 (SO)</layername>

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Ereigniskataster Naturgefahren",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 5 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Naturgefahren",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Naturgefahren",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Erfassungsbereiche Naturgefahren",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Erfassungsbereiche_",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       7.371,
-       47.075
+       7.372,
+       47.077
       ],
       [
-       8.037,
-       47.075
+       8.032,
+       47.077
       ],
       [
-       8.037,
-       47.504
+       8.032,
+       47.502
       ],
       [
-       7.371,
-       47.504
+       7.372,
+       47.502
       ],
       [
-       7.371,
-       47.075
+       7.372,
+       47.077
       ]
      ]
     ]
    },
    "properties": {
     "title": "Ereigniskataster Naturgefahren",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.naturereigniskataster",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Hinweisflächen Naturgefahren",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a012b.naturgefahrenkarte.hinweisflaechen.ueberlagert",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Naturgefahren Erhebungsgebiet",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Erhebungsgebiet",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Plan de gestion forestière, peuplement forestier",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Wald Waldentwicklungsplan Planungsperimeter",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "wald_wep_planungsperimeter",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Kanton Graubünden, Waldentwicklungsplan",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "WMS_Waldentwicklungsplan",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Plan de gestion forestière, peuplement forestier",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Jura",
     "layer": "ju.env_03_02",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ],
       [
-       8.046,
-       47.071
+       8.041,
+       47.073
       ],
       [
-       8.046,
-       47.504
+       8.041,
+       47.503
       ],
       [
-       7.339,
-       47.504
+       7.34,
+       47.503
       ],
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Wald (Nutzungsplanung)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.arp.nutzungsplanung.wald",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Waldentwicklungsplan (WEP)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Waldentwicklungsplan",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Waldentwicklungsplan",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "forst:waldentwicklungsplan",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Waldentwicklungsplan Kanton Zürich 2010: Waldfunktionen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "WaldWEP3ZHWMS",
     "offerings": [

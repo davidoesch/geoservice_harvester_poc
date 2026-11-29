@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "ÖREB-Kataster: AV, Auszug aus dem Plan für das Grundbuch",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 2 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "ÖREB-Kataster: AV, Auszug aus dem Plan für das Grundbuch",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.cadastre.av_grundbuchplan-oereb",
     "offerings": [
@@ -73,31 +73,31 @@
     "coordinates": [
      [
       [
-       3.233,
-       44.043
+       7.04,
+       47.02
       ],
       [
-       14.205,
-       44.043
+       8.329,
+       47.02
       ],
       [
-       14.205,
-       49.028
+       8.329,
+       47.563
       ],
       [
-       3.233,
-       49.028
+       7.04,
+       47.563
       ],
       [
-       3.233,
-       44.043
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Plan für das Grundbuch (ÖREB-Kataster)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.grundbuchplan_oereb",
     "offerings": [

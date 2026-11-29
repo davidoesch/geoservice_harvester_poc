@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Verkehrszählstellen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 15 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Verkehrszählung - übergeordnet",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.astra.strassenverkehrszaehlung-uebergeordnet",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Massnahmen motorisierter Individualverkehr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Gemeinde Emmen",
     "layer": "Massnahmen motorisierter Individualverkehr",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Verkehrszähldaten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Luzern",
     "layer": "0",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Standorte der Verkehrszählungen MIV",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Standorte der Verkehrszählungen MIV",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Verkehrszählungen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_avk_vkzsmeas_01",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Verkehrszählstellen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "KSVD_KSVDMS_VW_21435",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Verkehrszählstellen MIV",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "verkehrszaehlstellen_miv",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Verkehrszähldaten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Verkehrszähldaten",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Zählstellen: Motorisierter Individualverkehr",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "2",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Individualverkehr Zählstellen Motorfahrzeug",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.verkehr.individual.zaehlstellen.motorfahrzeug",
     "offerings": [
@@ -524,30 +524,30 @@
      [
       [
        7.34,
-       47.087
+       47.088
       ],
       [
-       8.028,
-       47.087
+       8.024,
+       47.088
       ],
       [
-       8.028,
-       47.495
-      ],
-      [
-       7.34,
-       47.495
+       8.024,
+       47.494
       ],
       [
        7.34,
-       47.087
+       47.494
+      ],
+      [
+       7.34,
+       47.088
       ]
      ]
     ]
    },
    "properties": {
     "title": "Verkehrszählstellen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.avt.verkehrszaehlstellen",
     "offerings": [
@@ -597,7 +597,7 @@
    },
    "properties": {
     "title": "Strassenverkehrszählung: Messstelle",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a121.strassenverkehrszaehlung.messstelle_scale",
     "offerings": [
@@ -647,7 +647,7 @@
    },
    "properties": {
     "title": "Strassenverkehrszählung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "strassenverkehrszaehlung",
     "offerings": [
@@ -697,7 +697,7 @@
    },
    "properties": {
     "title": "Verkehrszählstellen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_verkehrszaehlstellen",
     "offerings": [
@@ -747,7 +747,7 @@
    },
    "properties": {
     "title": "Verkehrsmessstellen motorisierter Individualverkehr MIV",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "verkehrszaehlstellen",
     "offerings": [

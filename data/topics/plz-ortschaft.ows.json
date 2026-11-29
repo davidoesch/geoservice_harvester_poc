@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "PLZ Ortschaft",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "av_plz_einteilung_a",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "av_plz_einteilung_a",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "PLZ Ortschaft",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.administrative-einteilung-plz",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "PLZ Ortschaft",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.administrative-einteilung-plz",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       5.849,
-       45.745
+       5.909,
+       45.789
       ],
       [
-       10.679,
-       45.745
+       10.559,
+       45.789
       ],
       [
-       10.679,
-       47.856
+       10.559,
+       47.814
       ],
       [
-       5.849,
-       47.856
+       5.909,
+       47.814
       ],
       [
-       5.849,
-       45.745
+       5.909,
+       45.789
       ]
      ]
     ]
    },
    "properties": {
     "title": "PLZ und Ortschaften",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.gebaeudeadressen.plz_ortschaften",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "PLZ und Ortschaft",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_plz_ortschaft",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Ortschaften mit gleicher PLZ",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "ortschaften-mit-gleicher-plz",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Hindernisse",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Sperrungen Wanderwege",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.astra.wanderland-sperrungen_umleitungen",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Hindernisse",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "obstacle",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "natürliche Wanderhindernisse",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_alg_wanderbfi_01",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Hindernisse",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "ATR_ATRHIND_VW_47325",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Wanderhindernisse Bauwerke",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "gewzustand_wanderhindernisse_bauwerke",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Aufzuhebende Fischwanderhindernisse",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Aufzuhebende_Fischwanderhindernisse",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Hindernis",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a118a.ausnahmetransportroute.hindernis",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Hindernisse",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Hindernisse",
     "offerings": [
@@ -417,7 +417,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_aln_fj_wtk_barriere_i_2009_l",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_giszhpub_fj_wtk_barriere_i_l",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -446,10 +446,10 @@
     ]
    },
    "properties": {
-    "title": "Barrieren I 2009 (293.23)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Barrieren I (293.4)",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0293_aln_fj_wtk_barriere_i_2009_l",
+    "layer": "ms:ogd-0293_giszhpub_fj_wtk_barriere_i_l",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

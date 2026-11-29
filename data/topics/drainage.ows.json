@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Drainage",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Drainagen Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.ver_entsorgung_kommunikation.724.0.drainagen_gde",
     "offerings": [
@@ -74,30 +74,30 @@
      [
       [
        7.424,
-       47.113
+       47.115
       ],
       [
-       7.981,
-       47.113
+       7.977,
+       47.115
       ],
       [
-       7.981,
-       47.504
-      ],
-      [
-       7.424,
-       47.504
+       7.977,
+       47.503
       ],
       [
        7.424,
-       47.113
+       47.503
+      ],
+      [
+       7.424,
+       47.115
       ]
      ]
     ]
    },
    "properties": {
     "title": "Drainagen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.alw.drainagen.daten.bemerkungen",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Drainage",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Wallis",
     "layer": "13",
     "offerings": [

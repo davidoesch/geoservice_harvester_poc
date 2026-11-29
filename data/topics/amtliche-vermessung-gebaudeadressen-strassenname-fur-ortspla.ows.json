@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Amtliche Vermessung/Gebäudeadressen: Strassenname (für Ortsplan)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Gebäudeadressen amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.location.av_gebaeudeadressen",
     "offerings": [
@@ -73,31 +73,31 @@
     "coordinates": [
      [
       [
-       5.849,
-       45.745
+       5.909,
+       45.789
       ],
       [
-       10.679,
-       45.745
+       10.559,
+       45.789
       ],
       [
-       10.679,
-       47.856
+       10.559,
+       47.814
       ],
       [
-       5.849,
-       47.856
+       5.909,
+       47.814
       ],
       [
-       5.849,
-       45.745
+       5.909,
+       45.789
       ]
      ]
     ]
    },
    "properties": {
     "title": "Gebäudeadressen (amtliche Vermessung)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.av.gebaeudeadressen",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung/Gebäudeadressen: Strassenname (für Ortsplan)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a018a.gebaeudeadresse.strassenname.farbig",
     "offerings": [

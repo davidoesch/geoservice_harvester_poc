@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Digitale Höhenmodelle",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Übersichtsplan Basel 1961 (digital erarbeitet)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "HP_Uebersichtsplan_Basel_digital_1961",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Digitaler Ortsplan: Gebäude",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "0",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       7.332,
-       47.066
+       7.04,
+       47.02
       ],
       [
-       8.036,
-       47.066
+       8.329,
+       47.02
       ],
       [
-       8.036,
-       47.509
+       8.329,
+       47.563
       ],
       [
-       7.332,
-       47.509
+       7.04,
+       47.563
       ],
       [
-       7.332,
-       47.066
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Digitales Oberflächenmodell (2023)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.swisstopo.lidar_2023.dsm",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Digitale Höhenmodelle",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "LidarZHWMS",
     "offerings": [

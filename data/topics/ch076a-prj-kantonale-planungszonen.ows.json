@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "CH076A (prj) Kantonale Planungszonen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Jagdbanngebiete kantonal (CH168)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.jagdbanngebiete-kantonal",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Planungszonen kantonal und kommunal (CH076)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.planungszonen",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.922,
+       46.896
       ],
       [
-       8.952,
-       46.531
+       8.923,
+       46.896
       ],
       [
-       8.952,
-       46.989
+       8.923,
+       46.897
       ],
       [
-       8.412,
-       46.989
+       8.922,
+       46.897
       ],
       [
-       8.412,
-       46.531
+       8.922,
+       46.896
       ]
      ]
     ]
    },
    "properties": {
     "title": "CH076A (prj) Kantonale Planungszonen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "oereb:ch076a_prj_kantonale_planungszonen",
     "offerings": [

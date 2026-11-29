@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Rodungen und Rodungsersatz",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "geodienste.ch WMS Rodungen und Rodungsersatz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "rodungen_und_rodungsersatz_v1_1",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Rodungen und Rodungsersatz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "RODUNGEN_RODOBJ_VW_40261",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Rodungen und Rodungsersatz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "0",
     "offerings": [
@@ -174,30 +174,30 @@
      [
       [
        7.362,
-       47.103
+       47.105
       ],
       [
-       8.035,
-       47.103
+       8.031,
+       47.105
       ],
       [
-       8.035,
-       47.485
-      ],
-      [
-       7.362,
-       47.485
+       8.031,
+       47.484
       ],
       [
        7.362,
-       47.103
+       47.484
+      ],
+      [
+       7.362,
+       47.105
       ]
      ]
     ]
    },
    "properties": {
     "title": "Rodungen und Rodungsersatz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.awjf.rodung_rodungsersatz",
     "offerings": [

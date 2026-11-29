@@ -62,7 +62,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2555435</xmin><ymin>1130343</ymin><xmax>2677858</xmax><ymax>1244527</ymax></extent>
+      <extent><xmin>2555436</xmin><ymin>1130454</ymin><xmax>2677783</xmax><ymax>1244415</ymax></extent>
       <id>geoharvester_kataster-belasteter-standorte_5</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=OEREBSTA_THEMEN_VW_36423&amp;styles&amp;url=https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_planningcadastre05_de_ms_wms/MapServer/WMSServer</datasource>
       <layername>Stand einer Gemeinde im ÖREB-Kataster (BE)</layername>

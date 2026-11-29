@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Gewässerschutzbereiche",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereiche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "gewaesserschutzkarte",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereiche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_afu_gsbereich",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereiche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "geodb.gsk25_gsk_protection",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereich",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.inlandwaters.gsbereich",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereiche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Gewaesserschutzbereiche",
     "offerings": [
@@ -274,30 +274,30 @@
      [
       [
        7.331,
-       47.071
+       47.073
       ],
       [
-       8.037,
-       47.071
+       8.033,
+       47.073
       ],
       [
-       8.037,
-       47.504
-      ],
-      [
-       7.331,
-       47.504
+       8.033,
+       47.503
       ],
       [
        7.331,
-       47.071
+       47.503
+      ],
+      [
+       7.331,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Gewässerschutz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.gewaesserschutz",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereich Au",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a013a.planerischergewaesserschutz.gsbereiche.bereich.au",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereiche",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Gewaesserschutzbereiche",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Gewässerschutzbereich Au (167.1)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "ms:ogd-0167_awel_gs_gewaesserschutzbereich_au_f",
     "offerings": [

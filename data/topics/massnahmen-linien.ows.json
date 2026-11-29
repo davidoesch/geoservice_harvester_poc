@@ -4,8 +4,8 @@
  "properties": {
   "lang": "de",
   "title": "Massnahmen (Linien)",
-  "updated": "2026-11-20T16:13:33+01:00",
-  "subtitle": "GeoHarvester topic: 2 providers",
+  "updated": "2026-11-29T12:26:48+01:00",
+  "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
     {
@@ -15,6 +15,56 @@
   }
  },
  "features": [
+  {
+   "type": "Feature",
+   "id": "https://map.bern.ch/arcgis/services/Geoportal/Richtplan_Fussverkehr/MapServer/WMSServer#7",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.308,
+       46.933
+      ],
+      [
+       7.485,
+       46.933
+      ],
+      [
+       7.485,
+       46.969
+      ],
+      [
+       7.308,
+       46.969
+      ],
+      [
+       7.308,
+       46.933
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Massnahme_1Prio_Linie",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Stadt Bern",
+    "layer": "7",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://map.bern.ch/arcgis/services/Geoportal/Richtplan_Fussverkehr/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
   {
    "type": "Feature",
    "id": "https://gis.gict.ch/ows/emmen_admin/WMS_Emmen_all_pub#Freiräume_Massnahmen_Linien",
@@ -47,7 +97,7 @@
    },
    "properties": {
     "title": "Freiräume_Massnahmen_Linien",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Gemeinde Emmen",
     "layer": "Freiräume_Massnahmen_Linien",
     "offerings": [
@@ -97,7 +147,7 @@
    },
    "properties": {
     "title": "Massnahmen (Linien)",
-    "updated": "2026-11-20T16:13:33+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "0",
     "offerings": [
@@ -109,6 +159,56 @@
         "method": "GET",
         "type": "application/xml",
         "href": "https://public.geo.lu.ch/ogd/services/managed/OMP05MAS_DS_V1_MP/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0480_afv_gv_ap_massnahmen_ogd_l",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.157,
+       47.142
+      ],
+      [
+       9.037,
+       47.142
+      ],
+      [
+       9.037,
+       47.712
+      ],
+      [
+       8.157,
+       47.712
+      ],
+      [
+       8.157,
+       47.142
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "AP Massnahmen Linien OGD (480.6)",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Zürich",
+    "layer": "ms:ogd-0480_afv_gv_ap_massnahmen_ogd_l",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://maps.zh.ch/wfs/OGDZHWFS?SERVICE=WFS&REQUEST=GetCapabilities"
        }
       ]
      }

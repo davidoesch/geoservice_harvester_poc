@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Amtliche Vermessung",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 10 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Geoportal_Amtliche_Vermessung_Kontur",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Bern",
     "layer": "Geoportal_Amtliche_Vermessung_Kontur",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Amtliche_Vermessung_Stadt_Zuerich",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Amtliche_Vermessung_Stadt_Zuerich",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung grau Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.81.0.amtliche_vermessung_grau_gde",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung grau Kt AR",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.1263.0.amtliche_vermessung_grau_kt_ar",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Amtliche Vermessung",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Fixpunkte amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.location.av_fixpunkte",
     "offerings": [
@@ -323,31 +323,31 @@
     "coordinates": [
      [
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ],
       [
-       8.037,
-       47.071
+       8.033,
+       47.073
       ],
       [
-       8.037,
-       47.504
+       8.033,
+       47.503
       ],
       [
-       7.339,
-       47.504
+       7.34,
+       47.503
       ],
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Grundstücke (amtliche Vermessung)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.av.grundstuecke",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Amtliche_Vermessung",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "Amtliche Vermessung",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung - Brücke/Passerelle",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "av_bruecke_passerelle",
     "offerings": [

@@ -54,7 +54,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2598509</xmin><ymin>1214555</ymin><xmax>2644953</xmax><ymax>1258863</ymax></extent>
+      <extent><xmin>2598585</xmin><ymin>1214777</ymin><xmax>2644653</xmax><ymax>1258638</ymax></extent>
       <id>geoharvester_wildtierkorridore_5</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.awjf.wildtierkorridore&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Wildtierkorridore (SO)</layername>

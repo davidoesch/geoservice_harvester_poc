@@ -17,7 +17,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2598890</xmin><ymin>1218001</ymin><xmax>2640863</xmax><ymax>1261613</ymax></extent>
+      <extent><xmin>2598890</xmin><ymin>1218223</ymin><xmax>2640563</xmax><ymax>1261500</ymax></extent>
       <id>geoharvester_drainage_1</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.alw.drainagen.daten.bemerkungen&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Drainagen (SO)</layername>

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Forstkreise",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Forstkreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_aw_fokr",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Löschkreise Kt AI",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.militaer_sicherheit.2717.0.loeschkreise_kt_ai",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Strassenkreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "strassenkreise",
     "offerings": [
@@ -173,31 +173,31 @@
     "coordinates": [
      [
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ],
       [
-       8.037,
-       47.071
+       8.033,
+       47.073
       ],
       [
-       8.037,
-       47.504
+       8.033,
+       47.503
       ],
       [
-       7.339,
-       47.504
+       7.34,
+       47.503
       ],
       [
-       7.339,
-       47.071
+       7.34,
+       47.073
       ]
      ]
     ]
    },
    "properties": {
     "title": "Forstkreis und Forstreviere",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.awjf.forstreviere.forstkreis_forstreviere",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Forstkreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a246a.gebietseinteilung_forst.forstkreise",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Forstkreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "forstkreis",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Forstkreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "forstkreise",
     "offerings": [

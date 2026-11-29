@@ -16,7 +16,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2590389</xmin><ymin>1217675</ymin><xmax>2647101</xmax><ymax>1263661</ymax></extent>
+      <extent><xmin>2590465</xmin><ymin>1217786</ymin><xmax>2646725</xmax><ymax>1263547</ymax></extent>
       <id>geoharvester_karst_1</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.karst&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Karst (SO)</layername>

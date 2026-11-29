@@ -16,7 +16,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2589467</xmin><ymin>1211673</ymin><xmax>2645908</xmax><ymax>1262095</ymax></extent>
+      <extent><xmin>2589620</xmin><ymin>1211895</ymin><xmax>2645533</xmax><ymax>1261869</ymax></extent>
       <id>geoharvester_okomorphologie-der-fliessgewasser_1</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.fliessgewaesser.oekomorphologie&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Ökomorphologie der Fliessgewässer (SO)</layername>

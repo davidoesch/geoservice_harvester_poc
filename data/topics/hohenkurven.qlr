@@ -55,7 +55,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2591824</xmin><ymin>1212448</ymin><xmax>2645754</xmax><ymax>1262538</ymax></extent>
+      <extent><xmin>2591900</xmin><ymin>1212892</ymin><xmax>2645003</xmax><ymax>1262199</ymax></extent>
       <id>geoharvester_hohenkurven_5</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.agi.lidar.hoehenkurven&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Höhenkurven 1m (SO)</layername>

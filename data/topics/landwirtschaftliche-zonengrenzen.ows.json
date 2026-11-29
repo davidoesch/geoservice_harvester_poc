@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Landwirtschaftliche Zonengrenzen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Zonengrenzen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.blw.landwirtschaftliche-zonengrenzen",
     "offerings": [
@@ -67,7 +67,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://www.geoportal.ch/services/wms/ktai#ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_kt",
+   "id": "https://www.geoportal.ch/services/wms/ktai#ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_ch",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -96,10 +96,10 @@
     ]
    },
    "properties": {
-    "title": "Landwirtschaftliche Zonengrenzen Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Landwirtschaftliche Zonengrenzen CH",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
-    "layer": "ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_kt",
+    "layer": "ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_ch",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -117,7 +117,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://www.geoportal.ch/services/wms/ktar#ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_kt",
+   "id": "https://www.geoportal.ch/services/wms/ktar#ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_ch",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -146,10 +146,10 @@
     ]
    },
    "properties": {
-    "title": "Landwirtschaftliche Zonengrenzen Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Landwirtschaftliche Zonengrenzen CH",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
-    "layer": "ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_kt",
+    "layer": "ch.geoportal.landwirtschaft.98.0.landwirtschaftliche_zonengrenzen_ch",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Limites des zones agricoles",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Freiburg",
     "layer": "0",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Zonengrenzen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "LW_Zonengrenzen",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Limites_zones_agricoles",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Jura",
     "layer": "ecr_12_12_cadastre_viticole",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Zonengrenzen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.alw.landwirtschaftliche_zonengrenzen",
     "offerings": [

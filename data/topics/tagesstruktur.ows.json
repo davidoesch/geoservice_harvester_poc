@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Tagesstruktur",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 5 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Strukturgüte Sohle",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.bafu.strukturguete-hochrhein_sohle",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Dachstrukturen 2D",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Dachstrukturen 2D",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Strukturerhalt - Ausgangslage",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zug",
     "layer": "rp_ta_strukturerhalt_stadt_zug",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Tagesstruktur",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "SO_Tagesstruktur",
     "offerings": [
@@ -217,7 +217,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_aln_fj_wtk_leitstruktur_2009_l",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_giszhpub_fj_wtk_leitstruktur_l",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -246,10 +246,10 @@
     ]
    },
    "properties": {
-    "title": "Leitstruktur 2009 (293.27)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Leitstruktur (293.8)",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0293_aln_fj_wtk_leitstruktur_2009_l",
+    "layer": "ms:ogd-0293_giszhpub_fj_wtk_leitstruktur_l",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

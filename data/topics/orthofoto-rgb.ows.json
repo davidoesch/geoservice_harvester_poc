@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Orthofoto RGB",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -23,31 +23,31 @@
     "coordinates": [
      [
       [
-       7.318,
-       47.059
+       7.04,
+       47.02
       ],
       [
-       8.053,
-       47.059
+       8.329,
+       47.02
       ],
       [
-       8.053,
-       47.636
+       8.329,
+       47.563
       ],
       [
-       7.318,
-       47.636
+       7.04,
+       47.563
       ],
       [
-       7.318,
-       47.059
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Orthofoto RGB",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.orthofoto_rgb_alle",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Orthofoto2017 RGB",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Orthofoto2017_RGB",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Orthofotos RGB - Zeitreise",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "OrthoRGBZHWMS",
     "offerings": [

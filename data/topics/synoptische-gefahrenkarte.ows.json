@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Synoptische Gefahrenkarte",
-  "updated": "2026-11-22T08:52:16+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Synoptisches Gefahrenhinweisgebiet",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "synoptisches_gefahrenhinweisgebiet",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Synoptische Gefahrengebiete, behördenverbindlich (Naturgefahrenkarte), Bundesdarstellung",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "NATGEFKA_SYGEFGEB_VW_28731",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Naturgefahrenkarte synoptisch Gefahrenhinweis Ufererosion",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "ngk_synoptisch_hwp_ufer",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Gefahren synoptisch",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.gefahrenkarte-synoptisch",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Gefahrenstufe synoptisch",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.gefahrenkarte-gefahrenstufe-synoptisch",
     "offerings": [
@@ -273,31 +273,31 @@
     "coordinates": [
      [
       [
-       7.036,
-       47.016
+       7.04,
+       47.02
       ],
       [
-       8.338,
-       47.016
+       8.329,
+       47.02
       ],
       [
-       8.338,
-       47.566
+       8.329,
+       47.563
       ],
       [
-       7.036,
-       47.566
+       7.04,
+       47.563
       ],
       [
-       7.036,
-       47.016
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Synoptische IK Rutschung (Naturgefahren)",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.naturgefahren.synoptische_ik.rutschung",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Synoptische Gefahrenkarte",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "GK_Synoptische_Gefahrenkarte",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "GK_SynoptischeGefahrenkarte",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "forst:gk_synoptischegefahrenkarte",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "WMS Naturgefahren: Synoptische Gefahrenkarte",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "AwelGKHWsynoptischWMS",
     "offerings": [

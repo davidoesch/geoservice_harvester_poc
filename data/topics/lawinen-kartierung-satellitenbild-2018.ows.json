@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Lawinen Kartierung Satellitenbild 2018",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Satellitenbilder",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Satellitenbilder",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Satellitenbild Sentinel2 (NDVI)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "Satellitenbild Sentinel2 (NDVI)",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       4.497,
-       44.952
+       7.04,
+       47.02
       ],
       [
-       12.731,
-       44.952
+       8.329,
+       47.02
       ],
       [
-       12.731,
-       48.884
+       8.329,
+       47.563
       ],
       [
-       4.497,
-       48.884
+       7.04,
+       47.563
       ],
       [
-       4.497,
-       44.952
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Sentinel-2 Satellitenbildmosaik 2018",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.swisstopo.sentinel_2018",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Lawinen Kartierung Satellitenbild 2018",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "forst:lawinen_kartierung_satellitenbild_2018",
     "offerings": [

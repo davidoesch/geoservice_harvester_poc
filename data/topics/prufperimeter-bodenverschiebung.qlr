@@ -28,7 +28,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2594256</xmin><ymin>1213890</ymin><xmax>2645458</xmax><ymax>1261758</ymax></extent>
+      <extent><xmin>2594332</xmin><ymin>1214224</ymin><xmax>2644783</xmax><ymax>1261419</ymax></extent>
       <id>geoharvester_prufperimeter-bodenverschiebung_2</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.schadstoffbelastete_boeden&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Prüfperimeter Bodenabtrag (SO)</layername>

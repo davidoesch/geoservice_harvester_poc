@@ -8,7 +8,7 @@
   </layer-tree-group>
   <maplayers>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2591444</xmin><ymin>1212337</ymin><xmax>2646129</xmax><ymax>1262652</ymax></extent>
+      <extent><xmin>2591520</xmin><ymin>1212559</ymin><xmax>2645754</xmax><ymax>1262538</ymax></extent>
       <id>geoharvester_windfeld-nacht_0</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.klimaanalysekarte.windpfeile_4uhr_zukunft&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Windfeld Nacht Zukunft 2060 (SO)</layername>

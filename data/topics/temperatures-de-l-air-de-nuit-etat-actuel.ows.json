@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Températures de l'air de nuit - Etat actuel",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 9 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Températures de l'air de nuit - Etat actuel",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Lausanne",
     "layer": "climat_temp_nuit_actuel",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Nächtliche Lufttemperatur, 2060",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "KLIMAMOD_TLUFT60N_14112",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Klimaanalyse 2030 Nacht (4 Uhr)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Klimaanalyse 2030 Nacht (4 Uhr)",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "P0_Nuit_temperature",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Neuenburg",
     "layer": "P0_Nuit_temperature",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "klimamodell_lufttemperatur_nacht",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "klimamodell_lufttemperatur_nacht",
     "offerings": [
@@ -273,31 +273,31 @@
     "coordinates": [
      [
       [
-       7.325,
-       47.06
+       7.04,
+       47.02
       ],
       [
-       8.056,
-       47.06
+       8.329,
+       47.02
       ],
       [
-       8.056,
-       47.515
+       8.329,
+       47.563
       ],
       [
-       7.325,
-       47.515
+       7.04,
+       47.563
       ],
       [
-       7.325,
-       47.06
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Klimaanalysekarte Nacht 2020",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.klimaanalysekarte_nacht_2020",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Klimaanalysekarte Nacht Lufttemperatur",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "klimakarten_nacht_lufttemperatur",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "klimakarte_nacht",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "umwelt:klimakarte_nacht",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Klimamodell 2024: Klimaanalysekarte Nacht - Zukunftsszenario",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "AwelLHKlimaanalyse2024NachtzukunftZHWMS",
     "offerings": [

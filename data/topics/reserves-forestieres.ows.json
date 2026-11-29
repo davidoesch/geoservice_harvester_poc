@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Réserves forestières",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 13 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Naturwaldreservate",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_aw_lvab_04",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Waldreservate (Biodiversitätsförderung im Wald)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
     "layer": "WALDBIO_VERTWALD_VW_23234",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Réserves forestières",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Freiburg",
     "layer": "0",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "RDPPF_RESERVES_FORESTIERES",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Genf",
     "layer": "0",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Kanton Graubünden, Waldbiodiversitaet",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "WMS_Waldbiodiversitaet",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "oereb_r160_forest_reserves_proj",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Jura",
     "layer": "oereb_r160_forest_reserves_proj",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Naturwaldreservat",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "Naturwaldreservat",
     "offerings": [
@@ -373,31 +373,31 @@
     "coordinates": [
      [
       [
-       7.036,
-       47.016
+       7.343,
+       47.074
       ],
       [
-       8.338,
-       47.016
+       8.031,
+       47.074
       ],
       [
-       8.338,
-       47.566
+       8.031,
+       47.498
       ],
       [
-       7.036,
-       47.566
+       7.343,
+       47.498
       ],
       [
-       7.036,
-       47.016
+       7.343,
+       47.074
       ]
      ]
     ]
    },
    "properties": {
     "title": "Programm Biodiversität im Wald",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.awjf.programm_biodiversitaet_wald_waldportal",
     "offerings": [
@@ -447,7 +447,7 @@
    },
    "properties": {
     "title": "Waldfunktion Biodiversität (Kap. 2.7)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Waldfunktion_Biodiversitaet",
     "offerings": [
@@ -497,7 +497,7 @@
    },
    "properties": {
     "title": "[CH-160.1] Riserve forestali",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Tessin",
     "layer": "ch_160_1_v2_0_riserve_forestali",
     "offerings": [
@@ -547,7 +547,7 @@
    },
    "properties": {
     "title": "vd.reserve_forestiere",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Waadt",
     "layer": "vd.reserve_forestiere",
     "offerings": [
@@ -597,7 +597,7 @@
    },
    "properties": {
     "title": "Réserves forestières",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Wallis",
     "layer": "37",
     "offerings": [
@@ -647,7 +647,7 @@
    },
    "properties": {
     "title": "B1 Naturwaldreservate",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "b1-naturwaldreservate",
     "offerings": [

@@ -17,7 +17,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2476276</xmin><ymin>1067179</ymin><xmax>2842451</xmax><ymax>1305620</ymax></extent>
+      <extent><xmin>2481041</xmin><ymin>1071977</ymin><xmax>2833663</xmax><ymax>1300590</ymax></extent>
       <id>geoharvester_amtliche-vermessung-gebaudeadressen-strassenname-fur-ortspla_1</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.agi.av.gebaeudeadressen&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Gebäudeadressen (amtliche Vermessung) (SO)</layername>

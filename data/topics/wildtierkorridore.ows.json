@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Wildtierkorridore",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 8 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Wildtierkorridore Überregional",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.bafu.fauna-wildtierkorridor_national",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Wildtierkorridore: Verbindungsachsen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_alg_WTKwildkorr",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Wildtierkorridore",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "wildtierkorridore",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Corridors à faune",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Freiburg",
     "layer": "0",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Wildtierkorridore von regionaler Bedeutung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.naturschutzinventar.kanton.wildtierkorridore",
     "offerings": [
@@ -273,31 +273,31 @@
     "coordinates": [
      [
       [
-       7.419,
-       47.082
+       7.42,
+       47.084
       ],
       [
-       8.035,
-       47.082
+       8.031,
+       47.084
       ],
       [
-       8.035,
-       47.479
+       8.031,
+       47.477
       ],
       [
-       7.419,
-       47.479
+       7.42,
+       47.477
       ],
       [
-       7.419,
-       47.082
+       7.42,
+       47.084
       ]
      ]
     ]
    },
    "properties": {
     "title": "Wildtierkorridore",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.awjf.wildtierkorridore",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Wildtierkorridore",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.chbafu.wildtierkorridor",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Überlastkorridore",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Uri",
     "layer": "forst:hw_ueberlastkorridoren",
     "offerings": [

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Aufenthaltsqualität am Tag (Grünflächen)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -17,7 +17,7 @@
  "features": [
   {
    "type": "Feature",
-   "id": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wms/MapServer/WMSServer#KLIMAPHK_GRFL60_VW_13829",
+   "id": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wfs/MapServer/WFSServer#of_climatologymeteorologyatmosphere01_de_ms_wfs:KLIMAPHK_GRFL60_VW_13829",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -47,18 +47,18 @@
    },
    "properties": {
     "title": "Aufenthaltsqualität in Grün- und Freiflächen (Tag), 2060",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
-    "layer": "KLIMAPHK_GRFL60_VW_13829",
+    "layer": "of_climatologymeteorologyatmosphere01_de_ms_wfs:KLIMAPHK_GRFL60_VW_13829",
     "offerings": [
      {
-      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",
       "operations": [
        {
         "code": "GetCapabilities",
         "method": "GET",
         "type": "application/xml",
-        "href": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wms/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
+        "href": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wfs/MapServer/WFSServer?SERVICE=WFS&REQUEST=GetCapabilities"
        }
       ]
      }
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Aufenthaltsqualität der Grün- und Freiflächen am Tag (14 Uhr)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.klima.klimakarten.planhinweiskarte.aufenthaltsqualitaet_gruenflaeche_tag",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Aufenthaltsqualität der Grünflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a250a.bewertungskarte_tag_therm_belastung_ausgleichsraum",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Aufenthaltsqualität am Tag (Grünflächen)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "aufenthaltsqualitaet",
     "offerings": [

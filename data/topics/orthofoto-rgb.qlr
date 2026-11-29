@@ -9,7 +9,7 @@
   </layer-tree-group>
   <maplayers>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2590835</xmin><ymin>1212005</ymin><xmax>2646173</xmax><ymax>1276329</ymax></extent>
+      <extent><xmin>2569693</xmin><ymin>1207739</ymin><xmax>2667007</xmax><ymax>1268412</ymax></extent>
       <id>geoharvester_orthofoto-rgb_0</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.agi.orthofoto_rgb_alle&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Orthofoto RGB (SO)</layername>

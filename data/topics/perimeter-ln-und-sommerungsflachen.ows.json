@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Perimeter LN- und Sömmerungsflächen",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Begrenzungsflächen-Perimeter",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.bazl.hindernisbegrenzungsflaechen-perimeter",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "geodienste.ch WMS Perimeter LN- und Sömmerungsflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "lwb_perimeter_ln_sf_v2_0",
     "offerings": [
@@ -117,39 +117,39 @@
   },
   {
    "type": "Feature",
-   "id": "https://oerebservice.apps.be.ch/cgi-bin/mapserv.fcgi?map=oereb_de#Überlagernde Zonenflächen",
+   "id": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer#LANDKULT_LNSOG_VW_15210",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       6.781,
-       46.234
+       6.863,
+       46.334
       ],
       [
-       8.617,
-       46.234
+       8.462,
+       46.334
       ],
       [
-       8.617,
-       47.379
+       8.462,
+       47.346
       ],
       [
-       6.781,
-       47.379
+       6.863,
+       47.346
       ],
       [
-       6.781,
-       46.234
+       6.863,
+       46.334
       ]
      ]
     ]
    },
    "properties": {
-    "title": "Überlagernde Zonenflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Perimeter LN- und Sömmerungsflächen, Bundesdarstellung",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Bern",
-    "layer": "Überlagernde Zonenflächen",
+    "layer": "LANDKULT_LNSOG_VW_15210",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -158,7 +158,7 @@
         "code": "GetCapabilities",
         "method": "GET",
         "type": "application/xml",
-        "href": "https://oerebservice.apps.be.ch/cgi-bin/mapserv.fcgi?map=oereb_de&SERVICE=WMS&REQUEST=GetCapabilities"
+        "href": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
        }
       ]
      }
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Perimeter LN und Sömmerungsflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Perimeter_LN_und_Soemmerungsflaechen",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Perimeter LN- und Sömmerungsflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Luzern",
     "layer": "2",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Perimeter LN- und Sömmerungsflächen 2024",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a060a.pln_soemmerungsflaechen.2024",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Perimeter LN- und Sömmerungsflächen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "perimeter_ln_soemmerungsflaechen",
     "offerings": [

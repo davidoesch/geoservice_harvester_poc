@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Naturschutzobjekte",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 6 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Naturschutzobjekt Hecke",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Winterthur",
     "layer": "NaturschutzobjektHecke",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Naturschutzobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Naturschutzobjekte",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "geschützte Naturobjekte innerhalb der Bauzone",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_are_bznatur_01",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Inv. der geschützten Naturobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "inventar_geschuetzter_naturobjekte",
     "offerings": [
@@ -224,30 +224,30 @@
      [
       [
        7.353,
-       47.073
+       47.074
       ],
       [
-       8.037,
-       47.073
+       8.033,
+       47.074
       ],
       [
-       8.037,
-       47.507
-      ],
-      [
-       7.353,
-       47.507
+       8.033,
+       47.505
       ],
       [
        7.353,
-       47.073
+       47.505
+      ],
+      [
+       7.353,
+       47.074
       ]
      ]
     ]
    },
    "properties": {
     "title": "Naturschutzobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.arp.naturschutzobjekte",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Naturschutzobjekte Ergänzungen 95",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "naturschutzobjekte-ergaenzungen-95",
     "offerings": [

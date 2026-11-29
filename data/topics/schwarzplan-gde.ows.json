@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Schwarzplan Gde",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-11-29T12:26:48+01:00",
   "subtitle": "GeoHarvester topic: 13 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Geoportal_Amtliche_Vermessung_schwarzweiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Stadt Bern",
     "layer": "Geoportal_Amtliche_Vermessung_schwarzweiss",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Basisplan schwarz/weiss 1:10000",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Fürstentum Liechtenstein",
     "layer": "li.abi.basisplansw10",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Bodenbedeckung schwarzweiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "geodienste.ch (kantonsübergreifend)",
     "layer": "LCSF",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Schwarzplan Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
     "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.1282.0.schwarzplan_gde",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Schwarzplan Gde",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
     "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.1282.0.schwarzplan_gde",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung Umkantone (schwarz-weiss)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "av_umkantone_sw",
     "offerings": [
@@ -321,7 +321,7 @@
    "geometry": null,
    "properties": {
     "title": "Parzellenplan schwarz-weiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Parzellenplan_Bodenbedeckung_sw",
     "offerings": [
@@ -371,7 +371,7 @@
    },
    "properties": {
     "title": "Einzelobjektflächen schwarz-weiss amtliche Vermessung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Glarus",
     "layer": "ch.gl.structure.av_eoflaechen-sw",
     "offerings": [
@@ -421,7 +421,7 @@
    },
    "properties": {
     "title": "Basisplan schwarz",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Basisplan_schwarz",
     "offerings": [
@@ -447,31 +447,31 @@
     "coordinates": [
      [
       [
-       3.233,
-       44.043
+       7.04,
+       47.02
       ],
       [
-       14.205,
-       44.043
+       8.329,
+       47.02
       ],
       [
-       14.205,
-       49.028
+       8.329,
+       47.563
       ],
       [
-       3.233,
-       49.028
+       7.04,
+       47.563
       ],
       [
-       3.233,
-       44.043
+       7.04,
+       47.02
       ]
      ]
     ]
    },
    "properties": {
     "title": "Hintergrundkarte schwarz-weiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.agi.hintergrundkarte_sw",
     "offerings": [
@@ -521,7 +521,7 @@
    },
    "properties": {
     "title": "Gebäude, schwarz-weiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a018a.bodenbedeckung.gebaeude_umriss.schwarz-weiss",
     "offerings": [
@@ -571,7 +571,7 @@
    },
    "properties": {
     "title": "Schwarzbarsch/Forellenbarsch",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_fischatlas_schwarzbarsch_forellenbarsch",
     "offerings": [
@@ -621,7 +621,7 @@
    },
    "properties": {
     "title": "Amtliche Vermessung in schwarz/weiss",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-11-29T12:26:48+01:00",
     "publisher": "Kanton Zürich",
     "layer": "AVswZHWMS",
     "offerings": [

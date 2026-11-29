@@ -1,0 +1,419 @@
+{
+ "type": "FeatureCollection",
+ "id": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/strassennamen.ows.json",
+ "properties": {
+  "lang": "de",
+  "title": "Strassennamen",
+  "updated": "2026-11-29T12:26:48+01:00",
+  "subtitle": "GeoHarvester topic: 8 providers",
+  "links": {
+   "profiles": [
+    {
+     "href": "http://www.opengis.net/spec/owc-geojson/1.0/req/core"
+    }
+   ]
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "id": "https://map.bern.ch/arcgis/services/Geoportal/Strassennamen/MapServer/WMSServer#1",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.306,
+       46.926
+      ],
+      [
+       7.491,
+       46.926
+      ],
+      [
+       7.491,
+       46.991
+      ],
+      [
+       7.306,
+       46.991
+      ],
+      [
+       7.306,
+       46.926
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Stadt Bern",
+    "layer": "1",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://map.bern.ch/arcgis/services/Geoportal/Strassennamen/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://www.ogd.stadt-zuerich.ch/wms/geoportal/Adressen_Stadt_Zuerich#Strassennamen",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.449,
+       47.322
+      ],
+      [
+       8.624,
+       47.322
+      ],
+      [
+       8.624,
+       47.434
+      ],
+      [
+       8.449,
+       47.434
+      ],
+      [
+       8.449,
+       47.322
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Stadt Zürich",
+    "layer": "Strassennamen",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://www.ogd.stadt-zuerich.ch/wms/geoportal/Adressen_Stadt_Zuerich?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://geowms.bl.ch/#gbp_strassennamen",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.306,
+       47.309
+      ],
+      [
+       8.037,
+       47.309
+      ],
+      [
+       8.037,
+       47.626
+      ],
+      [
+       7.306,
+       47.626
+      ],
+      [
+       7.306,
+       47.309
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Basel-Landschaft",
+    "layer": "gbp_strassennamen",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://geowms.bl.ch/?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://wms.geo.bs.ch/#ch.bs.strassennamen_stna",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       7.549,
+       47.515
+      ],
+      [
+       7.7,
+       47.515
+      ],
+      [
+       7.7,
+       47.605
+      ],
+      [
+       7.549,
+       47.605
+      ],
+      [
+       7.549,
+       47.515
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Basel-Stadt",
+    "layer": "ch.bs.strassennamen_stna",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://wms.geo.bs.ch/?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://services.geo.sg.ch/wss/service/SG00002_WMS/guest#Strassennamen",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.799,
+       46.901
+      ],
+      [
+       9.679,
+       46.901
+      ],
+      [
+       9.679,
+       47.538
+      ],
+      [
+       8.799,
+       47.538
+      ],
+      [
+       8.799,
+       46.901
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton St. Gallen",
+    "layer": "Strassennamen",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://services.geo.sg.ch/wss/service/SG00002_WMS/guest?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://map.geo.sz.ch/mapserv_proxy#ch.sz.a018a.gebaeudeadresse.strassenname.schwarz-weiss",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.345,
+       46.878
+      ],
+      [
+       9.051,
+       46.878
+      ],
+      [
+       9.051,
+       47.237
+      ],
+      [
+       8.345,
+       47.237
+      ],
+      [
+       8.345,
+       46.878
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassenname",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Schwyz",
+    "layer": "ch.sz.a018a.gebaeudeadresse.strassenname.schwarz-weiss",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://map.geo.sz.ch/mapserv_proxy?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://ows.geo.tg.ch/geofy_access_proxy/basisplanf#Strassennamen",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.631,
+       47.348
+      ],
+      [
+       9.505,
+       47.348
+      ],
+      [
+       9.505,
+       47.711
+      ],
+      [
+       8.631,
+       47.711
+      ],
+      [
+       8.631,
+       47.348
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassennamen",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Thurgau",
+    "layer": "Strassennamen",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://ows.geo.tg.ch/geofy_access_proxy/basisplanf?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://services.geo.zg.ch/ows/BasisplanFarbe#zg.av_strassenname",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       8.394,
+       47.083
+      ],
+      [
+       8.7,
+       47.083
+      ],
+      [
+       8.7,
+       47.233
+      ],
+      [
+       8.394,
+       47.233
+      ],
+      [
+       8.394,
+       47.083
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Strassenname",
+    "updated": "2026-11-29T12:26:48+01:00",
+    "publisher": "Kanton Zug",
+    "layer": "zg.av_strassenname",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://services.geo.zg.ch/ows/BasisplanFarbe?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

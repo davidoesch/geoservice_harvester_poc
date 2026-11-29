@@ -34,7 +34,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2595934</xmin><ymin>1223672</ymin><xmax>2635899</xmax><ymax>1260247</ymax></extent>
+      <extent><xmin>2596010</xmin><ymin>1223783</ymin><xmax>2635674</xmax><ymax>1260134</ymax></extent>
       <id>geoharvester_tigermuckenbekampfungsgebiet_3</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.gesa.tigermueckenausbreitungsgebiet&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Tigermückenausbreitungs- und Bekämpfungszone (SO)</layername>
