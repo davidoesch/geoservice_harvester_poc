@@ -1,10 +1,10 @@
 {
  "type": "FeatureCollection",
- "id": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudebauperiode-gwr-kt.ows.json",
+ "id": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-baujahr-gde.ows.json",
  "properties": {
   "lang": "de",
-  "title": "Gebäudebauperiode GWR Kt",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "title": "Abwasser Baujahr Gde",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 2 providers",
   "links": {
    "profiles": [
@@ -17,7 +17,7 @@
  "features": [
   {
    "type": "Feature",
-   "id": "https://www.geoportal.ch/services/wms/ktai#ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
+   "id": "https://www.geoportal.ch/services/wms/ktai#ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -46,10 +46,10 @@
     ]
    },
    "properties": {
-    "title": "Gebäudebauperiode GWR Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Abwasser Baujahr Gde",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Appenzell Innerrhoden",
-    "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
+    "layer": "ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -67,7 +67,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://www.geoportal.ch/services/wms/ktar#ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
+   "id": "https://www.geoportal.ch/services/wms/ktar#ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -96,10 +96,10 @@
     ]
    },
    "properties": {
-    "title": "Gebäudebauperiode GWR Kt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Abwasser Baujahr Gde",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Appenzell Ausserrhoden",
-    "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
+    "layer": "ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",

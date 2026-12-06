@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Agglomerationsprogramm Umsetzung (Fläche)",
-  "updated": "2026-11-29T12:26:48+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Agglomerationsprogramme: Perimeter",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_avk_aggloPerimeter",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Agglomerationsprogramme",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.arp.agglomerationsprogramme",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.599,
+       46.769
       ],
       [
-       8.952,
-       46.531
+       8.675,
+       46.769
       ],
       [
-       8.952,
-       46.989
+       8.675,
+       46.906
       ],
       [
-       8.412,
-       46.989
+       8.599,
+       46.906
       ],
       [
-       8.412,
-       46.531
+       8.599,
+       46.769
       ]
      ]
     ]
    },
    "properties": {
     "title": "Agglomerationsprogramm Umsetzung (Fläche)",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "raumplanung:are_aggloprogramm_umsetzung_surface",
     "offerings": [

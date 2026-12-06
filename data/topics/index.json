@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:26:48+01:00",
+ "generated": "2026-12-06T09:33:09+01:00",
  "topics": [
   {
    "id": "300-jahrliche-ereignisse-lawinenprozesse-naturgefahrenkarte-",
@@ -519,6 +519,40 @@
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/absturze.ows.json"
   },
   {
+   "id": "abwasser-baujahr-gde",
+   "label": "Abwasser Baujahr Gde",
+   "owners": [
+    "KT_AI",
+    "KT_AR"
+   ],
+   "members": [
+    {
+     "key": "KT_AI|https://www.geoportal.ch/services/wms/ktai|ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
+     "title": "Abwasser Baujahr Gde",
+     "owner": "KT_AI",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoportal.ch/services/wms/ktai",
+      "layer": "ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde"
+     }
+    },
+    {
+     "key": "KT_AR|https://www.geoportal.ch/services/wms/ktar|ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde",
+     "title": "Abwasser Baujahr Gde",
+     "owner": "KT_AR",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoportal.ch/services/wms/ktar",
+      "layer": "ch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2748971,1246415&z=4&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.ver_entsorgung_kommunikation.3063.0.abwasser_baujahr_gde%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-baujahr-gde.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-baujahr-gde.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-baujahr-gde.ows.json"
+  },
+  {
    "id": "abwasser-bauwerk",
    "label": "Abwasser: Bauwerk",
    "owners": [
@@ -551,6 +585,40 @@
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-bauwerk.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-bauwerk.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-bauwerk.ows.json"
+  },
+  {
+   "id": "abwasser-fernwirkkabelpunkt",
+   "label": "Abwasser Fernwirkkabelpunkt",
+   "owners": [
+    "Geodienste",
+    "KT_UR"
+   ],
+   "members": [
+    {
+     "key": "Geodienste|https://geodienste.ch/db/leitungskataster_v2_0_0/deu|abwasser_kabelpunkt",
+     "title": "Abwasser: Kabelpunkt",
+     "owner": "Geodienste",
+     "service": {
+      "type": "WMS",
+      "url": "https://geodienste.ch/db/leitungskataster_v2_0_0/deu",
+      "layer": "abwasser_kabelpunkt"
+     }
+    },
+    {
+     "key": "KT_UR|https://geo.ur.ch/wms|leitungen:abw_fernwirkkabelpunkt",
+     "title": "Abwasser Fernwirkkabelpunkt",
+     "owner": "KT_UR",
+     "service": {
+      "type": "WMS",
+      "url": "https://geo.ur.ch/wms",
+      "layer": "leitungen:abw_fernwirkkabelpunkt"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2652414,1185968&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgeodienste.ch%2Fdb%2Fleitungskataster_v2_0_0%2Fdeu%7Cabwasser_kabelpunkt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cleitungen%3Aabw_fernwirkkabelpunkt%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-fernwirkkabelpunkt.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-fernwirkkabelpunkt.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/abwasser-fernwirkkabelpunkt.ows.json"
   },
   {
    "id": "abwasser-funktion-hierarchisch-gde",
@@ -1345,7 +1413,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2654417,1216729&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_avk_aggloPoints%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.agglomerationsprogramme.massnahmen_1g%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Aare_agglopgrogramm_massnahmen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2643842,1229993&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_avk_aggloPoints%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.agglomerationsprogramme.massnahmen_1g%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Aare_agglopgrogramm_massnahmen%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-massnahmen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-massnahmen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-massnahmen.ows.json"
@@ -1390,7 +1458,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2646807,1228352&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_avk_aggloPerimeter%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.agglomerationsprogramme%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Aare_aggloprogramm_umsetzung_surface%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2636489,1241399&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_avk_aggloPerimeter%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.agglomerationsprogramme%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Aare_aggloprogramm_umsetzung_surface%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-umsetzung-flache.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-umsetzung-flache.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/agglomerationsprogramm-umsetzung-flache.ows.json"
@@ -2055,13 +2123,13 @@
      }
     },
     {
-     "key": "KT_GR|https://wms.geo.gr.ch/waldbiodiversitaet|WNO_Altholzhinseln_3240",
+     "key": "KT_GR|https://wms.geo.gr.ch/waldbiodiversitaet|WNO_Altholzinseln_3240",
      "title": "3240 Altholzinseln",
      "owner": "KT_GR",
      "service": {
       "type": "WMS",
       "url": "https://wms.geo.gr.ch/waldbiodiversitaet",
-      "layer": "WNO_Altholzhinseln_3240"
+      "layer": "WNO_Altholzinseln_3240"
      }
     },
     {
@@ -2075,7 +2143,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2728491,1186157&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_aw_lvab_02%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Fwaldbiodiversitaet%7CWNO_Altholzhinseln_3240%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00077_WMS%2Fguest%7CAltholzinseln_SG%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2728491,1186157&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_aw_lvab_02%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Fwaldbiodiversitaet%7CWNO_Altholzinseln_3240%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00077_WMS%2Fguest%7CAltholzinseln_SG%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/altholzinseln.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/altholzinseln.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/altholzinseln.ows.json"
@@ -4023,17 +4091,17 @@
      }
     },
     {
-     "key": "KT_ZH|https://wms.zh.ch/ArchDenkmalZHWMS|archaeologische-zonen",
+     "key": "KT_ZH|https://wms.zh.ch/ArchWMS|ArchWMS",
      "title": "Archäologische Zonen",
      "owner": "KT_ZH",
      "service": {
       "type": "WMS",
-      "url": "https://wms.zh.ch/ArchDenkmalZHWMS",
-      "layer": "archaeologische-zonen"
+      "url": "https://wms.zh.ch/ArchWMS",
+      "layer": "ArchWMS"
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2642178,731230&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.sigip.ch%2Fmapserv_proxy%3Fogcserver%3Dows%7Czones_archeologiques%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogd.stadt-zuerich.ch%2Fwms%2Fgeoportal%2FArchaeologische_Quartiere%7Carchaeologische_quartiere_a%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservice.geo.llv.li%2Fservice%2Fwms%7Cli.aku.arch_perimter%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_ka_arch%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Foerebservice.apps.be.ch%2Fcgi-bin%2Fmapserv.fcgi%3Fmap%3Doereb_de%7Cgeodb.archinv_schutzg%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Carchaeologische_schutzzonen_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.bs.ch%2F%7Cch.bs.informationsstelle_arci%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmaps.fr.ch%2Fags%2Fservices%2FOpenData%2FPerimetres_archeologiques%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.society.archaeologischezonen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FARCHFSTL_DS_V1_MP%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.archaeologie.fundstellen.punkt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.ada.archaeologie.fundstellen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.sz.ch%2Fmapserv_proxy%7Cch.sz.a152a.archaeologische_fundstellen.flaeche%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Frichtplankt200k%7CArchaeologische_Fundstellen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ti.ch%2Fservice%7Cac_032_1_v1_0_mappa_archeologica_elementi%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cweitere%3Aarchaeologische_funderwartungsgebiete%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogc.vd.ch%2Fpublic%2Fservices%2FOGC%2FwmsVD%2FMapserver%2FWMSServer%7Cvd.region_archeologique%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fsit.vs.ch%2Farcgis%2Fservices%2FArchaeologie%2FMapServer%2FWMSServer%7C1%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Fows%2Fnutzungsplanung%7Czg_archaeologische_fundstaetten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FArchDenkmalZHWMS%7Carchaeologische-zonen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2642178,731230&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.sigip.ch%2Fmapserv_proxy%3Fogcserver%3Dows%7Czones_archeologiques%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogd.stadt-zuerich.ch%2Fwms%2Fgeoportal%2FArchaeologische_Quartiere%7Carchaeologische_quartiere_a%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservice.geo.llv.li%2Fservice%2Fwms%7Cli.aku.arch_perimter%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_ka_arch%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Foerebservice.apps.be.ch%2Fcgi-bin%2Fmapserv.fcgi%3Fmap%3Doereb_de%7Cgeodb.archinv_schutzg%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Carchaeologische_schutzzonen_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.bs.ch%2F%7Cch.bs.informationsstelle_arci%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmaps.fr.ch%2Fags%2Fservices%2FOpenData%2FPerimetres_archeologiques%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.society.archaeologischezonen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FARCHFSTL_DS_V1_MP%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.archaeologie.fundstellen.punkt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.ada.archaeologie.fundstellen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.sz.ch%2Fmapserv_proxy%7Cch.sz.a152a.archaeologische_fundstellen.flaeche%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Frichtplankt200k%7CArchaeologische_Fundstellen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ti.ch%2Fservice%7Cac_032_1_v1_0_mappa_archeologica_elementi%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cweitere%3Aarchaeologische_funderwartungsgebiete%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogc.vd.ch%2Fpublic%2Fservices%2FOGC%2FwmsVD%2FMapserver%2FWMSServer%7Cvd.region_archeologique%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fsit.vs.ch%2Farcgis%2Fservices%2FArchaeologie%2FMapServer%2FWMSServer%7C1%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Fows%2Fnutzungsplanung%7Czg_archaeologische_fundstaetten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FArchWMS%7CArchWMS%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/archaologische-fundstellen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/archaologische-fundstellen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/archaologische-fundstellen.ows.json"
@@ -4654,13 +4722,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0608_giszhpub_gis_einzelbaeume_2022_f",
-     "title": "Einzelbäume (608.1)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0609_giszhpub_gis_einzelbaeume_2018_f",
+     "title": "Einzelbäume (609.1)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0608_giszhpub_gis_einzelbaeume_2022_f"
+      "layer": "ms:ogd-0609_giszhpub_gis_einzelbaeume_2018_f"
      }
     }
    ],
@@ -4680,13 +4748,13 @@
    ],
    "members": [
     {
-     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wfs/MapServer/WFSServer|of_climatologymeteorologyatmosphere01_de_ms_wfs:KLIMAPHK_GRFL60_VW_13829",
+     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wms/MapServer/WMSServer|KLIMAPHK_GRFL60_VW_13829",
      "title": "Aufenthaltsqualität in Grün- und Freiflächen (Tag), 2060",
      "owner": "KT_BE",
      "service": {
-      "type": "WFS",
-      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wfs/MapServer/WFSServer",
-      "layer": "of_climatologymeteorologyatmosphere01_de_ms_wfs:KLIMAPHK_GRFL60_VW_13829"
+      "type": "WMS",
+      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_climatologymeteorologyatmosphere01_de_ms_wms/MapServer/WMSServer",
+      "layer": "KLIMAPHK_GRFL60_VW_13829"
      }
     },
     {
@@ -4720,7 +4788,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2687723,1246544&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.klima.klimakarten.planhinweiskarte.aufenthaltsqualitaet_gruenflaeche_tag%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.sz.ch%2Fmapserv_proxy%7Cch.sz.a250a.bewertungskarte_tag_therm_belastung_ausgleichsraum%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FAwelHitzebelastungZHWMS%7Caufenthaltsqualitaet%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2638061,1215708&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoservice.apps.be.ch%2Fgeoservice3%2Fservices%2Fa42geo%2Fof_climatologymeteorologyatmosphere01_de_ms_wms%2FMapServer%2FWMSServer%7CKLIMAPHK_GRFL60_VW_13829%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.klima.klimakarten.planhinweiskarte.aufenthaltsqualitaet_gruenflaeche_tag%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.sz.ch%2Fmapserv_proxy%7Cch.sz.a250a.bewertungskarte_tag_therm_belastung_ausgleichsraum%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FAwelHitzebelastungZHWMS%7Caufenthaltsqualitaet%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/aufenthaltsqualitat-am-tag-grunflachen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/aufenthaltsqualitat-am-tag-grunflachen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/aufenthaltsqualitat-am-tag-grunflachen.ows.json"
@@ -6908,7 +6976,6 @@
     "Bund",
     "CITY_Pully",
     "Geodienste",
-    "KT_AI",
     "KT_AR",
     "KT_BL",
     "KT_BS",
@@ -6951,23 +7018,13 @@
      }
     },
     {
-     "key": "KT_AI|https://www.geoportal.ch/services/wms/ktai|ch.geoportal.raumplanung_grundstueckskataster.241.0.solaranlagen_bewilligungspflichtig_kt_ai",
-     "title": "Solaranlagen, bewilligungspflichtig Kt AI",
-     "owner": "KT_AI",
-     "service": {
-      "type": "WMS",
-      "url": "https://www.geoportal.ch/services/wms/ktai",
-      "layer": "ch.geoportal.raumplanung_grundstueckskataster.241.0.solaranlagen_bewilligungspflichtig_kt_ai"
-     }
-    },
-    {
-     "key": "KT_AR|https://www.geoportal.ch/services/wms/ktar|ch.geoportal.bevoelkerung_gesellschaft_kultur.3737.0.solaranlagen_bewilligungspflicht_kt_ar",
-     "title": "Solaranlagen, Bewilligungspflicht Kt AR",
+     "key": "KT_AR|https://www.geoportal.ch/services/wms/ktar|ch.geoportal.ver_entsorgung_kommunikation.605.0.solaranlagen_strom__waerme_kt_ar",
+     "title": "Solaranlagen Strom & Wärme Kt AR",
      "owner": "KT_AR",
      "service": {
       "type": "WMS",
       "url": "https://www.geoportal.ch/services/wms/ktar",
-      "layer": "ch.geoportal.bevoelkerung_gesellschaft_kultur.3737.0.solaranlagen_bewilligungspflicht_kt_ar"
+      "layer": "ch.geoportal.ver_entsorgung_kommunikation.605.0.solaranlagen_strom__waerme_kt_ar"
      }
     },
     {
@@ -7051,7 +7108,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2665339,818753&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=ch.bfe.solarenergie-eignung-daecher%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.sigip.ch%2Fmapserv_proxy%3Fogcserver%3Dows%7Cpully_cadastre_photovoltaique%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeodienste.ch%2Fdb%2Frichtplanung_erneuerbare_energien_v1_0_0%2Fdeu%7Csolarenergie_flaechen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.raumplanung_grundstueckskataster.241.0.solaranlagen_bewilligungspflichtig_kt_ai%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.bevoelkerung_gesellschaft_kultur.3737.0.solaranlagen_bewilligungspflicht_kt_ar%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Csolarenergie_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.bs.ch%2F%7CSolarpotenzial%20Photovoltaik%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.planning.baubewilligungspflicht_solaranlagen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Frrip_nordbuenden%7CSolaranlage%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FSOLANLOF_COL_V1_MP%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.energie.verfahrenskarte.solaranlage%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.solaranlagen_bewilligungsverfahren%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fbeurteilungsolaranlagen%7CBeurteilung_Solaranlagen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2665339,818753&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=ch.bfe.solarenergie-eignung-daecher%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.sigip.ch%2Fmapserv_proxy%3Fogcserver%3Dows%7Cpully_cadastre_photovoltaique%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeodienste.ch%2Fdb%2Frichtplanung_erneuerbare_energien_v1_0_0%2Fdeu%7Csolarenergie_flaechen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.ver_entsorgung_kommunikation.605.0.solaranlagen_strom__waerme_kt_ar%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Csolarenergie_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.bs.ch%2F%7CSolarpotenzial%20Photovoltaik%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.planning.baubewilligungspflicht_solaranlagen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Frrip_nordbuenden%7CSolaranlage%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FSOLANLOF_COL_V1_MP%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.energie.verfahrenskarte.solaranlage%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.arp.solaranlagen_bewilligungsverfahren%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fbeurteilungsolaranlagen%7CBeurteilung_Solaranlagen%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/baubewilligungspflicht-bei-solaranlagen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/baubewilligungspflicht-bei-solaranlagen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/baubewilligungspflicht-bei-solaranlagen.ows.json"
@@ -11409,7 +11466,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2723172,1205501&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.earthcover.av_bb-namen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2723020,1205498&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.earthcover.av_bb-namen%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/bodenbedeckung-amtliche-vermessung.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/bodenbedeckung-amtliche-vermessung.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/bodenbedeckung-amtliche-vermessung.ows.json"
@@ -13242,7 +13299,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679242,1185616&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.strassenverkehrszaehlung%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cstrassen%3Ach014_strassenverkehrszaehlung_regionales_und_lokales_netz%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2672918,1188780&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.strassenverkehrszaehlung%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cstrassen%3Ach014_strassenverkehrszaehlung_regionales_und_lokales_netz%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch014-strassenverkehrszahlung-regionales-und-lokales-netz.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch014-strassenverkehrszahlung-regionales-und-lokales-netz.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch014-strassenverkehrszahlung-regionales-und-lokales-netz.ows.json"
@@ -13321,7 +13378,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2678077,1194377&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.jagdbanngebiete-kantonal%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.planungszonen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Coereb%3Ach076a_prj_kantonale_planungszonen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2672878,1194283&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.jagdbanngebiete-kantonal%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.planungszonen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Coereb%3Ach076a_prj_kantonale_planungszonen%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch076a-prj-kantonale-planungszonen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch076a-prj-kantonale-planungszonen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/ch076a-prj-kantonale-planungszonen.ows.json"
@@ -14610,62 +14667,6 @@
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmal.ows.json"
   },
   {
-   "id": "denkmalschutz-einzelobjekte",
-   "label": "Denkmalschutz Einzelobjekte",
-   "owners": [
-    "KT_GL",
-    "KT_GR",
-    "KT_SH",
-    "KT_ZH"
-   ],
-   "members": [
-    {
-     "key": "KT_GL|https://map.geo.gl.ch/ows/mainmap|ch.gl.society.denkmalschutzobjekte_punkte",
-     "title": "Denkmalschutz Einzelobjekte",
-     "owner": "KT_GL",
-     "service": {
-      "type": "WMS",
-      "url": "https://map.geo.gl.ch/ows/mainmap",
-      "layer": "ch.gl.society.denkmalschutzobjekte_punkte"
-     }
-    },
-    {
-     "key": "KT_GR|https://wms.geo.gr.ch/nutzungsplanung_kommunal|Objektschutz_Flaechenobjekte",
-     "title": "Objektschutz Flächenobjekte",
-     "owner": "KT_GR",
-     "service": {
-      "type": "WMS",
-      "url": "https://wms.geo.gr.ch/nutzungsplanung_kommunal",
-      "layer": "Objektschutz_Flaechenobjekte"
-     }
-    },
-    {
-     "key": "KT_SH|https://wms.geo.sh.ch/wms|sh.planung.denkmalpflege.denkmalschutz",
-     "title": "Denkmalschutzobjekte",
-     "owner": "KT_SH",
-     "service": {
-      "type": "WMS",
-      "url": "https://wms.geo.sh.ch/wms",
-      "layer": "sh.planung.denkmalpflege.denkmalschutz"
-     }
-    },
-    {
-     "key": "KT_ZH|https://wms.zh.ch/ArchDenkmalZHWMS|inv-umgebung",
-     "title": "Denkmalschutzobjekte Umgebung",
-     "owner": "KT_ZH",
-     "service": {
-      "type": "WMS",
-      "url": "https://wms.zh.ch/ArchDenkmalZHWMS",
-      "layer": "inv-umgebung"
-     }
-    }
-   ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2741338,1210606&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.society.denkmalschutzobjekte_punkte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Fnutzungsplanung_kommunal%7CObjektschutz_Flaechenobjekte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.planung.denkmalpflege.denkmalschutz%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FArchDenkmalZHWMS%7Cinv-umgebung%2Ct%2C0.85",
-   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-einzelobjekte.qlr",
-   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-einzelobjekte.lyrx",
-   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-einzelobjekte.ows.json"
-  },
-  {
    "id": "denkmalschutz-entwurf",
    "label": "Denkmalschutz (Entwurf)",
    "owners": [
@@ -14698,6 +14699,62 @@
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-entwurf.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-entwurf.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-entwurf.ows.json"
+  },
+  {
+   "id": "denkmalschutzobjekte",
+   "label": "Denkmalschutzobjekte",
+   "owners": [
+    "KT_GL",
+    "KT_GR",
+    "KT_SH",
+    "KT_ZH"
+   ],
+   "members": [
+    {
+     "key": "KT_GL|https://map.geo.gl.ch/ows/mainmap|ch.gl.society.denkmalschutz_schutzobjekte_flaechen",
+     "title": "Denkmalschutz: Schutzobjekte (Flächenobjekte)",
+     "owner": "KT_GL",
+     "service": {
+      "type": "WMS",
+      "url": "https://map.geo.gl.ch/ows/mainmap",
+      "layer": "ch.gl.society.denkmalschutz_schutzobjekte_flaechen"
+     }
+    },
+    {
+     "key": "KT_GR|https://wms.geo.gr.ch/nutzungsplanung_kommunal|Objektschutz_Flaechenobjekte",
+     "title": "Objektschutz Flächenobjekte",
+     "owner": "KT_GR",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.geo.gr.ch/nutzungsplanung_kommunal",
+      "layer": "Objektschutz_Flaechenobjekte"
+     }
+    },
+    {
+     "key": "KT_SH|https://wms.geo.sh.ch/wms|sh.planung.denkmalpflege.denkmalschutz",
+     "title": "Denkmalschutzobjekte",
+     "owner": "KT_SH",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.geo.sh.ch/wms",
+      "layer": "sh.planung.denkmalpflege.denkmalschutz"
+     }
+    },
+    {
+     "key": "KT_ZH|https://wms.zh.ch/ArchDenkmalZHWMS|ArchDenkmalZHWMS",
+     "title": "Denkmalschutzobjekte",
+     "owner": "KT_ZH",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.zh.ch/ArchDenkmalZHWMS",
+      "layer": "ArchDenkmalZHWMS"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2741338,1210606&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.society.denkmalschutz_schutzobjekte_flaechen%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Fnutzungsplanung_kommunal%7CObjektschutz_Flaechenobjekte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.sh.ch%2Fwms%7Csh.planung.denkmalpflege.denkmalschutz%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FArchDenkmalZHWMS%7CArchDenkmalZHWMS%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutzobjekte.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutzobjekte.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutzobjekte.ows.json"
   },
   {
    "id": "denkmalverzeichnis",
@@ -16008,7 +16065,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679737,1185292&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.binnenschifffahrt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.binnenschifffahrt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cgewaesser%3Ach100_einschraenkungen_binnenschifffahrt%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2672878,1194283&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.binnenschifffahrt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.binnenschifffahrt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cgewaesser%3Ach100_einschraenkungen_binnenschifffahrt%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einschrankungen-fur-die-binnenschifffahrt-ch100.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einschrankungen-fur-die-binnenschifffahrt-ch100.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einschrankungen-fur-die-binnenschifffahrt-ch100.ows.json"
@@ -17011,7 +17068,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2663322,1204282&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.bern.ch%2Farcgis%2Fservices%2FGeoportal%2FStadtplan_farbig%2FMapServer%2FWMSServer%7C21%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.structure.av_eo-namen%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2663326,1204115&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fmap.bern.ch%2Farcgis%2Fservices%2FGeoportal%2FStadtplan_farbig%2FMapServer%2FWMSServer%7C21%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fmap.geo.gl.ch%2Fows%2Fmainmap%7Cch.gl.structure.av_eo-namen%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einzelobjektnamen-amtliche-vermessung.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einzelobjektnamen-amtliche-vermessung.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/einzelobjektnamen-amtliche-vermessung.ows.json"
@@ -17785,7 +17842,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2720446,1207340&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.703.0.energiequelle_warmwasser_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.703.0.energiequelle_warmwasser_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cenergie%3Aafe_energietraeger_warmwasser%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2720440,1207840&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.703.0.energiequelle_warmwasser_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.703.0.energiequelle_warmwasser_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cenergie%3Aafe_energietraeger_warmwasser%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/energiequelle-warmwasser-gwr-kt.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/energiequelle-warmwasser-gwr-kt.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/energiequelle-warmwasser-gwr-kt.ows.json"
@@ -23876,40 +23933,6 @@
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudealter.ows.json"
   },
   {
-   "id": "gebaudebauperiode-gwr-kt",
-   "label": "Gebäudebauperiode GWR Kt",
-   "owners": [
-    "KT_AI",
-    "KT_AR"
-   ],
-   "members": [
-    {
-     "key": "KT_AI|https://www.geoportal.ch/services/wms/ktai|ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
-     "title": "Gebäudebauperiode GWR Kt",
-     "owner": "KT_AI",
-     "service": {
-      "type": "WMS",
-      "url": "https://www.geoportal.ch/services/wms/ktai",
-      "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt"
-     }
-    },
-    {
-     "key": "KT_AR|https://www.geoportal.ch/services/wms/ktar|ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt",
-     "title": "Gebäudebauperiode GWR Kt",
-     "owner": "KT_AR",
-     "service": {
-      "type": "WMS",
-      "url": "https://www.geoportal.ch/services/wms/ktar",
-      "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt"
-     }
-    }
-   ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2748971,1246415&z=4&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.67.0.gebaeudebauperiode_gwr_kt%2Ct%2C0.85",
-   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudebauperiode-gwr-kt.qlr",
-   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudebauperiode-gwr-kt.lyrx",
-   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudebauperiode-gwr-kt.ows.json"
-  },
-  {
    "id": "gebaudebaustruktur-gwr-kt",
    "label": "Gebäudebaustruktur GWR Kt",
    "owners": [
@@ -24199,40 +24222,6 @@
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudeinformation.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudeinformation.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudeinformation.ows.json"
-  },
-  {
-   "id": "gebaudekategorie-gwr-kt",
-   "label": "Gebäudekategorie GWR Kt",
-   "owners": [
-    "KT_AI",
-    "KT_AR"
-   ],
-   "members": [
-    {
-     "key": "KT_AI|https://www.geoportal.ch/services/wms/ktai|ch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt",
-     "title": "Gebäudekategorie GWR Kt",
-     "owner": "KT_AI",
-     "service": {
-      "type": "WMS",
-      "url": "https://www.geoportal.ch/services/wms/ktai",
-      "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt"
-     }
-    },
-    {
-     "key": "KT_AR|https://www.geoportal.ch/services/wms/ktar|ch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt",
-     "title": "Gebäudekategorie GWR Kt",
-     "owner": "KT_AR",
-     "service": {
-      "type": "WMS",
-      "url": "https://www.geoportal.ch/services/wms/ktar",
-      "layer": "ch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt"
-     }
-    }
-   ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2748971,1246415&z=4&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktai%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoportal.ch%2Fservices%2Fwms%2Fktar%7Cch.geoportal.basiskarten_bodenbedeckung_bilddaten.704.0.gebaeudekategorie_gwr_kt%2Ct%2C0.85",
-   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudekategorie-gwr-kt.qlr",
-   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudekategorie-gwr-kt.lyrx",
-   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gebaudekategorie-gwr-kt.ows.json"
   },
   {
    "id": "gebaudenummern-fehlend-gwr-kt",
@@ -25139,6 +25128,7 @@
    "id": "gefahrenhinweiskarte",
    "label": "Gefahrenhinweiskarte",
    "owners": [
+    "KT_AG",
     "KT_BL",
     "KT_LU",
     "KT_TG",
@@ -25146,6 +25136,16 @@
     "KT_VS"
    ],
    "members": [
+    {
+     "key": "KT_AG|https://wms.geo.ag.ch/public/ows|ch_ag_geo_are_ghkmurgang",
+     "title": "Gefahrenhinweiskarte Murgang",
+     "owner": "KT_AG",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.geo.ag.ch/public/ows",
+      "layer": "ch_ag_geo_are_ghkmurgang"
+     }
+    },
     {
      "key": "KT_BL|https://geowms.bl.ch/|ghk_sturzgefahren_group",
      "title": "Gefahrenhinweiskarte Sturzgefahren",
@@ -25197,10 +25197,44 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2642178,731230&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Cghk_sturzgefahren_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FGHKXXXXX_COL_V1_MP%2FMapServer%2FWMSServer%7C3%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fgefahrenhinweiskarte%7CGefahrenhinweiskarte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Curec%3Agk_gefahrenhinweiskarte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fsit.vs.ch%2Farcgis%2Fservices%2FNATGEF%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2642178,731230&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_are_ghkmurgang%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Cghk_sturzgefahren_group%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FGHKXXXXX_COL_V1_MP%2FMapServer%2FWMSServer%7C3%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fgefahrenhinweiskarte%7CGefahrenhinweiskarte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Curec%3Agk_gefahrenhinweiskarte%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fsit.vs.ch%2Farcgis%2Fservices%2FNATGEF%2FMapServer%2FWMSServer%7C0%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte.ows.json"
+  },
+  {
+   "id": "gefahrenhinweiskarte-hochwasser-murgang",
+   "label": "Gefahrenhinweiskarte Hochwasser, Murgang",
+   "owners": [
+    "KT_AG",
+    "KT_BL"
+   ],
+   "members": [
+    {
+     "key": "KT_AG|https://wms.geo.ag.ch/public/ows|ch_ag_geo_are_ghkmurgang_01",
+     "title": "Gefahrenhinweiskarte Hochwasser, Murgang",
+     "owner": "KT_AG",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.geo.ag.ch/public/ows",
+      "layer": "ch_ag_geo_are_ghkmurgang_01"
+     }
+    },
+    {
+     "key": "KT_BL|https://geowms.bl.ch/|ghk_wassergefahren_murgang",
+     "title": "Gefahrenhinweiskarte Wassergefahren Murgang",
+     "owner": "KT_BL",
+     "service": {
+      "type": "WMS",
+      "url": "https://geowms.bl.ch/",
+      "layer": "ghk_wassergefahren_murgang"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2631447,1252641&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_are_ghkmurgang_01%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Cghk_wassergefahren_murgang%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-hochwasser-murgang.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-hochwasser-murgang.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-hochwasser-murgang.ows.json"
   },
   {
    "id": "gefahrenhinweiskarte-permanente-rutschungen",
@@ -25269,40 +25303,6 @@
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-rutschgefahren-spontane-rutschungen.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-rutschgefahren-spontane-rutschungen.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-rutschgefahren-spontane-rutschungen.ows.json"
-  },
-  {
-   "id": "gefahrenhinweiskarte-uberschwemmung-talflusse",
-   "label": "Gefahrenhinweiskarte Überschwemmung Talflüsse",
-   "owners": [
-    "KT_BL",
-    "KT_LU"
-   ],
-   "members": [
-    {
-     "key": "KT_BL|https://geowms.bl.ch/|ghk_wassergefahren_ueberschwemmung_talfluesse",
-     "title": "Gefahrenhinweiskarte Überschwemmung Talflüsse",
-     "owner": "KT_BL",
-     "service": {
-      "type": "WMS",
-      "url": "https://geowms.bl.ch/",
-      "layer": "ghk_wassergefahren_ueberschwemmung_talfluesse"
-     }
-    },
-    {
-     "key": "KT_LU|https://public.geo.lu.ch/ogd/services/managed/GHKXXXXX_COL_V1_MP/MapServer/WMSServer|4",
-     "title": "Gefahrenhinweiskarte: Überschwemmung und Übersarung",
-     "owner": "KT_LU",
-     "service": {
-      "type": "WMS",
-      "url": "https://public.geo.lu.ch/ogd/services/managed/GHKXXXXX_COL_V1_MP/MapServer/WMSServer",
-      "layer": "4"
-     }
-    }
-   ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2635577,1228293&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgeowms.bl.ch%2F%7Cghk_wassergefahren_ueberschwemmung_talfluesse%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fpublic.geo.lu.ch%2Fogd%2Fservices%2Fmanaged%2FGHKXXXXX_COL_V1_MP%2FMapServer%2FWMSServer%7C4%2Ct%2C0.85",
-   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-uberschwemmung-talflusse.qlr",
-   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-uberschwemmung-talflusse.lyrx",
-   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/gefahrenhinweiskarte-uberschwemmung-talflusse.ows.json"
   },
   {
    "id": "gefahrenkarte-hochwasser",
@@ -29888,13 +29888,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0460_awel_lh_gruenflaechen_f",
-     "title": "GRUENFLAECHEN_F (460.2)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0597_awel_lh_gruenflaechen_2024_f",
+     "title": "GRUENFLAECHEN_2024_F (597.3)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0460_awel_lh_gruenflaechen_f"
+      "layer": "ms:ogd-0597_awel_lh_gruenflaechen_2024_f"
      }
     }
    ],
@@ -32648,13 +32648,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_barriere_i_l",
-     "title": "Barrieren I (293.4)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_aln_fj_wtk_barriere_i_2009_l",
+     "title": "Barrieren I 2009 (293.23)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0293_giszhpub_fj_wtk_barriere_i_l"
+      "layer": "ms:ogd-0293_aln_fj_wtk_barriere_i_2009_l"
      }
     }
    ],
@@ -34639,6 +34639,40 @@
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/informationsquelle-warmwasser-gwr-kt.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/informationsquelle-warmwasser-gwr-kt.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/informationsquelle-warmwasser-gwr-kt.ows.json"
+  },
+  {
+   "id": "infrastructures-agricoles-drainage",
+   "label": "Infrastructures agricoles : Drainage",
+   "owners": [
+    "KT_BE",
+    "KT_JU"
+   ],
+   "members": [
+    {
+     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer|LIABE_ENTWAESL_VW_48295",
+     "title": "Entwässerung (Landw. Infrastruktur), Linie, Bundesdarstellung",
+     "owner": "KT_BE",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer",
+      "layer": "LIABE_ENTWAESL_VW_48295"
+     }
+    },
+    {
+     "key": "KT_JU|https://geoservices.jura.ch/wms|ju.ecr_12_19",
+     "title": "Infrastructures agricoles : Drainage",
+     "owner": "KT_JU",
+     "service": {
+      "type": "WMS",
+      "url": "https://geoservices.jura.ch/wms",
+      "layer": "ju.ecr_12_19"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2586872,1223568&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoservice.apps.be.ch%2Fgeoservice3%2Fservices%2Fa42geo%2Fof_farming01_de_ms_wms%2FMapServer%2FWMSServer%7CLIABE_ENTWAESL_VW_48295%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeoservices.jura.ch%2Fwms%7Cju.ecr_12_19%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/infrastructures-agricoles-drainage.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/infrastructures-agricoles-drainage.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/infrastructures-agricoles-drainage.ows.json"
   },
   {
    "id": "infrastructures-d-accueil-en-foret-points",
@@ -37967,13 +38001,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_achsen_national_f",
-     "title": "Nationale Ausbreitungsachsen (293.1)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_achsen_national_2009_f",
+     "title": "Nationale Ausbreitungsachsen 2009 (293.20)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_national_f"
+      "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_national_2009_f"
      }
     }
    ],
@@ -40991,6 +41025,7 @@
     "CITY_Emmen",
     "CITY_Zuerich",
     "KT_AG",
+    "KT_BE",
     "KT_GR",
     "KT_SG",
     "KT_SO",
@@ -41027,6 +41062,16 @@
       "type": "WMS",
       "url": "https://wms.geo.ag.ch/public/ows",
       "layer": "ch_ag_geo_atb_kuba"
+     }
+    },
+    {
+     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer|LIABE_KUBAUP_VW_48290",
+     "title": "Kunstbauten, Bundesdarstellung",
+     "owner": "KT_BE",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer",
+      "layer": "LIABE_KUBAUP_VW_48290"
      }
     },
     {
@@ -41090,7 +41135,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2732620,1172404&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgis.gict.ch%2Fows%2Femmen_admin%2FWMS_Emmen_all_pub%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogd.stadt-zuerich.ch%2Fwms%2Fgeoportal%2FVerkehrsachsensystem_Stadt_Zuerich%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_atb_kuba%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Flangsamverkehr%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00002_WMS%2Fguest%7CO_Kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.avt.kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fkunstbauten%7Clayer_kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Fows%2Fkunstbauten%7Czg_kunstbauten%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2714489,1172471&z=1&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgis.gict.ch%2Fows%2Femmen_admin%2FWMS_Emmen_all_pub%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.ogd.stadt-zuerich.ch%2Fwms%2Fgeoportal%2FVerkehrsachsensystem_Stadt_Zuerich%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.ag.ch%2Fpublic%2Fows%7Cch_ag_geo_atb_kuba%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoservice.apps.be.ch%2Fgeoservice3%2Fservices%2Fa42geo%2Fof_farming01_de_ms_wms%2FMapServer%2FWMSServer%7CLIABE_KUBAUP_VW_48290%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Flangsamverkehr%7CKunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00002_WMS%2Fguest%7CO_Kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.avt.kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows.geo.tg.ch%2Fgeofy_access_proxy%2Fkunstbauten%7Clayer_kunstbauten%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Fows%2Fkunstbauten%7Czg_kunstbauten%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/kunstbauten.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/kunstbauten.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/kunstbauten.ows.json"
@@ -42392,13 +42437,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0170_giszhpub_lw_nutzungsflaechen_2017_f",
-     "title": "Landwirtschaftliche Kulturflächen (2017) (170.2017)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0170_giszhpub_lw_kulturen_bwe_2026_f",
+     "title": "Landwirtschaftliche Kulturflächen (2026) (170.2026)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0170_giszhpub_lw_nutzungsflaechen_2017_f"
+      "layer": "ms:ogd-0170_giszhpub_lw_kulturen_bwe_2026_f"
      }
     }
    ],
@@ -44320,7 +44365,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679069,1194564&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.liegenschaften%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.liegenschaften%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Ach026_auengebiete%2Ct%2C0.85%3BWMTS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Ftc%2Fwmts%2F1.0.0%2FWMTSCapabilities.xml%7Czg.up5000_ech0056%2Ct%2C0.85%3BWMTS%7Chttps%3A%2F%2Ftile.osm.ch%2F1.0.0%2FWMTSCapabilities.xml%7CSOSM%20CH1903%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2674709,1195706&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.liegenschaften%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.liegenschaften%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Craumplanung%3Ach026_auengebiete%2Ct%2C0.85%3BWMTS%7Chttps%3A%2F%2Fservices.geo.zg.ch%2Ftc%2Fwmts%2F1.0.0%2FWMTSCapabilities.xml%7Czg.up5000_ech0056%2Ct%2C0.85%3BWMTS%7Chttps%3A%2F%2Ftile.osm.ch%2F1.0.0%2FWMTSCapabilities.xml%7CSOSM%20CH1903%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/liegenschaften-amtliche-vermessung-ch059.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/liegenschaften-amtliche-vermessung-ch059.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/liegenschaften-amtliche-vermessung-ch059.ows.json"
@@ -45727,13 +45772,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_massnahmen_p",
-     "title": "Massnahmen (293.9)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_aln_fj_wtk_massnahmen_2009_p",
+     "title": "Massnahmen 2009 (293.28)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0293_giszhpub_fj_wtk_massnahmen_p"
+      "layer": "ms:ogd-0293_aln_fj_wtk_massnahmen_2009_p"
      }
     }
    ],
@@ -50557,7 +50602,7 @@
     },
     {
      "key": "KT_ZH|https://wms.zh.ch/OrthoZHWMS|OrthoZHWMS",
-     "title": "Orthofoto ZH 2014-2025",
+     "title": "Orthofoto ZH 2014-2026",
      "owner": "KT_ZH",
      "service": {
       "type": "WMS",
@@ -50625,7 +50670,7 @@
     },
     {
      "key": "KT_ZH|https://wms.zh.ch/OrthoZHWMS|ortho",
-     "title": "Orthofoto ZH aktuell (2024/25)",
+     "title": "Orthofoto ZH aktuell (2026)",
      "owner": "KT_ZH",
      "service": {
       "type": "WMS",
@@ -50700,8 +50745,7 @@
    "label": "Orthofoto RGB",
    "owners": [
     "KT_SO",
-    "KT_TG",
-    "KT_ZH"
+    "KT_TG"
    ],
    "members": [
     {
@@ -50723,19 +50767,9 @@
       "url": "https://ows-raster.geo.tg.ch/geofy_access_proxy/orthofoto2017",
       "layer": "Orthofoto2017_RGB"
      }
-    },
-    {
-     "key": "KT_ZH|https://wms.zh.ch/OrthoRGBZHWMS|OrthoRGBZHWMS",
-     "title": "Orthofotos RGB - Zeitreise",
-     "owner": "KT_ZH",
-     "service": {
-      "type": "WMS",
-      "url": "https://wms.zh.ch/OrthoRGBZHWMS",
-      "layer": "OrthoRGBZHWMS"
-     }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2662475,1254757&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.agi.orthofoto_rgb_alle%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows-raster.geo.tg.ch%2Fgeofy_access_proxy%2Forthofoto2017%7COrthofoto2017_RGB%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.zh.ch%2FOrthoRGBZHWMS%7COrthoRGBZHWMS%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2662690,1246642&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fgeo.so.ch%2Fapi%2Fwms%7Cch.so.agi.orthofoto_rgb_alle%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fows-raster.geo.tg.ch%2Fgeofy_access_proxy%2Forthofoto2017%7COrthofoto2017_RGB%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/orthofoto-rgb.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/orthofoto-rgb.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/orthofoto-rgb.ows.json"
@@ -56647,13 +56681,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_achsen_regional_f",
-     "title": "Regionale Ausbreitungsachsen (293.2)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_achsen_regional_2009_f",
+     "title": "Regionale Ausbreitungsachsen 2009 (293.21)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_regional_f"
+      "layer": "ms:ogd-0293_giszhpub_fj_wtk_achsen_regional_2009_f"
      }
     }
    ],
@@ -57712,13 +57746,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_12000_p",
-     "title": "Fliessrichtung Oberflächenabfluss P300 für Massstab 1:12'000 (35.15)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_3000_p",
+     "title": "Fliessrichtung Oberflächenabfluss P300 für Massstab 1:3'000 (35.13)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_12000_p"
+      "layer": "ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_3000_p"
      }
     }
    ],
@@ -59869,10 +59903,11 @@
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seen.ows.json"
   },
   {
-   "id": "seilbahnen-mit-bundeskonzession",
-   "label": "Seilbahnen mit Bundeskonzession",
+   "id": "seilbahn-bundesdarstellung",
+   "label": "Seilbahn, Bundesdarstellung",
    "owners": [
     "Bund",
+    "KT_BE",
     "KT_SG"
    ],
    "members": [
@@ -59887,6 +59922,16 @@
      }
     },
     {
+     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer|LIABE_SEILBNL_VW_48291",
+     "title": "Seilbahn, Bundesdarstellung",
+     "owner": "KT_BE",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer",
+      "layer": "LIABE_SEILBNL_VW_48291"
+     }
+    },
+    {
      "key": "KT_SG|https://services.geo.sg.ch/wss/service/SG00002_WMS/guest|P_Seilbahnen",
      "title": "P_Seilbahnen",
      "owner": "KT_SG",
@@ -59897,10 +59942,44 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2684419,1180364&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=ch.bav.seilbahnen-bundeskonzession%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00002_WMS%2Fguest%7CP_Seilbahnen%2Ct%2C0.85",
-   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahnen-mit-bundeskonzession.qlr",
-   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahnen-mit-bundeskonzession.lyrx",
-   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahnen-mit-bundeskonzession.ows.json"
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2684419,1180364&z=0&bgLayer=ch.swisstopo.pixelkarte-grau&layers=ch.bav.seilbahnen-bundeskonzession%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.geoservice.apps.be.ch%2Fgeoservice3%2Fservices%2Fa42geo%2Fof_farming01_de_ms_wms%2FMapServer%2FWMSServer%7CLIABE_SEILBNL_VW_48291%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fservices.geo.sg.ch%2Fwss%2Fservice%2FSG00002_WMS%2Fguest%7CP_Seilbahnen%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-bundesdarstellung.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-bundesdarstellung.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-bundesdarstellung.ows.json"
+  },
+  {
+   "id": "seilbahn-station-bundesdarstellung",
+   "label": "Seilbahn, Station, Bundesdarstellung",
+   "owners": [
+    "KT_BE",
+    "KT_GR"
+   ],
+   "members": [
+    {
+     "key": "KT_BE|https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer|LIABE_SEILBNP_VW_48292",
+     "title": "Seilbahn, Station, Bundesdarstellung",
+     "owner": "KT_BE",
+     "service": {
+      "type": "WMS",
+      "url": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer",
+      "layer": "LIABE_SEILBNP_VW_48292"
+     }
+    },
+    {
+     "key": "KT_GR|https://wms.geo.gr.ch/seilbahnen|Seilbahnstationen_",
+     "title": "Seilbahnstationen",
+     "owner": "KT_GR",
+     "service": {
+      "type": "WMS",
+      "url": "https://wms.geo.gr.ch/seilbahnen",
+      "layer": "Seilbahnstationen_"
+     }
+    }
+   ],
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2713795,1169861&z=2&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.geoservice.apps.be.ch%2Fgeoservice3%2Fservices%2Fa42geo%2Fof_farming01_de_ms_wms%2FMapServer%2FWMSServer%7CLIABE_SEILBNP_VW_48292%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwms.geo.gr.ch%2Fseilbahnen%7CSeilbahnstationen_%2Ct%2C0.85",
+   "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-station-bundesdarstellung.qlr",
+   "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-station-bundesdarstellung.lyrx",
+   "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/seilbahn-station-bundesdarstellung.ows.json"
   },
   {
    "id": "seismische-baugrundklasse-f2-hinweiskarte",
@@ -64981,7 +65060,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679737,1185292&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.stromversorgungssicherheit%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.stromversorgungssicherheit%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cenergie%3Ach183_stromversorgungssicherheit_netzgebiete%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679587,1185122&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.stromversorgungssicherheit%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.stromversorgungssicherheit%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Cenergie%3Ach183_stromversorgungssicherheit_netzgebiete%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/stromversorgungssicherheit-netzgebiete-ch183.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/stromversorgungssicherheit-netzgebiete-ch183.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/stromversorgungssicherheit-netzgebiete-ch183.ows.json"
@@ -65543,13 +65622,13 @@
      }
     },
     {
-     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_giszhpub_fj_wtk_leitstruktur_l",
-     "title": "Leitstruktur (293.8)",
+     "key": "KT_ZH|https://maps.zh.ch/wfs/OGDZHWFS|ms:ogd-0293_aln_fj_wtk_leitstruktur_2009_l",
+     "title": "Leitstruktur 2009 (293.27)",
      "owner": "KT_ZH",
      "service": {
       "type": "WFS",
       "url": "https://maps.zh.ch/wfs/OGDZHWFS",
-      "layer": "ms:ogd-0293_giszhpub_fj_wtk_leitstruktur_l"
+      "layer": "ms:ogd-0293_aln_fj_wtk_leitstruktur_2009_l"
      }
     }
    ],
@@ -70073,7 +70152,7 @@
      }
     }
    ],
-   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2679737,1185292&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.waldabstandslinien%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.waldabstandslinien%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Coereb%3Ach159_prj_waldabstandslinien%2Ct%2C0.85",
+   "mapgeo": "https://map.geo.admin.ch/#/map?lang=de&center=2672878,1194283&z=3&bgLayer=ch.swisstopo.pixelkarte-grau&layers=WMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fnw%2Fservice%7Cch.nw.waldabstandslinien%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fwww.gis-daten.ch%2Fwms%2Fow%2Fservice%7Cch.ow.waldabstandslinien%2Ct%2C0.85%3BWMS%7Chttps%3A%2F%2Fgeo.ur.ch%2Fwms%7Coereb%3Ach159_prj_waldabstandslinien%2Ct%2C0.85",
    "qlr": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/waldabstandslinien-ch159.qlr",
    "lyrx": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/waldabstandslinien-ch159.lyrx",
    "owc": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/waldabstandslinien-ch159.ows.json"

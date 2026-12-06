@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Liegenschaften (amtliche Vermessung) (CH059)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 5 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Liegenschaften (amtliche Vermessung) (CH059)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.liegenschaften",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Liegenschaften (amtliche Vermessung) (CH059)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.liegenschaften",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.406,
+       46.553
       ],
       [
-       8.952,
-       46.531
+       8.837,
+       46.553
       ],
       [
-       8.952,
-       46.989
+       8.837,
+       46.909
       ],
       [
-       8.412,
-       46.989
+       8.406,
+       46.909
       ],
       [
-       8.412,
-       46.531
+       8.406,
+       46.553
       ]
      ]
     ]
    },
    "properties": {
     "title": "CH026 Auengebiet",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "raumplanung:ch026_auengebiete",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Uebersichtsplan 1:5000 2008(LV95, eCH0056)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg.up5000_ech0056",
     "offerings": [
@@ -221,7 +221,7 @@
    "geometry": null,
    "properties": {
     "title": "SOSM CH1903",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Swiss OpenStreetMap Association (SOSM)",
     "layer": "SOSM CH1903",
     "offerings": [

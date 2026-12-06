@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Gemeindestrassenplan",
-  "updated": "2026-11-22T08:52:16+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Kommunale Bebauungspläne (Punkte)",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Luzern",
     "layer": "3",
     "offerings": [
@@ -73,31 +73,31 @@
     "coordinates": [
      [
       [
-       9.036,
-       47.127
+       9.032,
+       46.99
       ],
       [
        9.662,
-       47.127
+       46.99
       ],
       [
        9.662,
        47.504
       ],
       [
-       9.036,
+       9.032,
        47.504
       ],
       [
-       9.036,
-       47.127
+       9.032,
+       46.99
       ]
      ]
     ]
    },
    "properties": {
     "title": "Gemeindestrassenplan_projektiert",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "Gemeindestrassenplan_projektiert",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Gemeindestrassenplan",
-    "updated": "2026-11-22T08:52:16+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "strassen:gemeindestrassenplan_genehmigt",
     "offerings": [

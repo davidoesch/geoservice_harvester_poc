@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Massnahmen",
-  "updated": "2026-11-29T12:26:48+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Massnahmen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Stadt Bern",
     "layer": "1",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Massnahmen ÖV",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Gemeinde Emmen",
     "layer": "Massnahmen ÖV",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Frei- und Grünraum - Massnahme",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Stadt Zug",
     "layer": "rp_tm_frei_gruenraum_stadt_zug",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Massnahmentyp",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "strategische_revitalisierung_massnahmentyp",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Massnahme",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Massnahme",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Massnahmen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Luzern",
     "layer": "6",
     "offerings": [
@@ -317,7 +317,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_giszhpub_fj_wtk_massnahmen_p",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0293_aln_fj_wtk_massnahmen_2009_p",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -346,10 +346,10 @@
     ]
    },
    "properties": {
-    "title": "Massnahmen (293.9)",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "title": "Massnahmen 2009 (293.28)",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0293_giszhpub_fj_wtk_massnahmen_p",
+    "layer": "ms:ogd-0293_aln_fj_wtk_massnahmen_2009_p",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

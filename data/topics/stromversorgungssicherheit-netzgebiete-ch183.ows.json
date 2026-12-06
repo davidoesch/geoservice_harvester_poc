@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Stromversorgungssicherheit Netzgebiete (CH183)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Stromversorgungssicherheit Netzgebiete (CH183)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.stromversorgungssicherheit",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Stromversorgungssicherheit Netzgebiete (CH183)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.stromversorgungssicherheit",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.403,
-       46.525
+       8.395,
+       46.522
       ],
       [
-       8.965,
-       46.525
+       8.961,
+       46.522
       ],
       [
-       8.965,
+       8.961,
        46.995
       ],
       [
-       8.403,
+       8.395,
        46.995
       ],
       [
-       8.403,
-       46.525
+       8.395,
+       46.522
       ]
      ]
     ]
    },
    "properties": {
     "title": "CH183 Stromversorgungssicherheit: Netzgebiete",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "energie:ch183_stromversorgungssicherheit_netzgebiete",
     "offerings": [

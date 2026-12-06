@@ -1,0 +1,3 @@
+Timestamp,Operator,URL,Issue
+2026-12-06T07:21:58.235666+01:00,CITY_Bern,https://map.bern.ch/arcgis/services/Geoportal/Amtliche_Vermessung_Kontur/MapServer/WFSServer?SERVICE=WFS&REQUEST=GetCapabilities,GET request yielded HTTP response status code 400 (failing since 2026-12-06; 48 layers of the previous run kept)
+2026-12-06T07:22:44.716900+01:00,CITY_Bern,https://map.bern.ch/arcgis/services/Geoportal/Amtliche_Vermessung_farbig/MapServer/WFSServer?SERVICE=WFS&REQUEST=GetCapabilities,GET request yielded HTTP response status code 400 (failing since 2026-12-06; 55 layers of the previous run kept)

@@ -62,7 +62,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2593801</xmin><ymin>1214446</ymin><xmax>2644707</xmax><ymax>1261418</ymax></extent>
+      <extent><xmin>2593801</xmin><ymin>1214446</ymin><xmax>2648023</xmax><ymax>1261444</ymax></extent>
       <id>geoharvester_grundwassernutzung_6</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=ch.so.afu.wasserbewirtschaftung.sondierung&amp;styles&amp;url=https://geo.so.ch/api/wms</datasource>
       <layername>Sondierungen (Grundwasserbewirtschaftung) (SO)</layername>

@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Waldabstandslinien (CH159)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Waldabstandslinien (CH159)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.waldabstandslinien",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Waldabstandslinien (CH159)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.waldabstandslinien",
     "offerings": [
@@ -118,36 +118,10 @@
   {
    "type": "Feature",
    "id": "https://geo.ur.ch/wms#oereb:ch159_prj_waldabstandslinien",
-   "geometry": {
-    "type": "Polygon",
-    "coordinates": [
-     [
-      [
-       8.403,
-       46.525
-      ],
-      [
-       8.965,
-       46.525
-      ],
-      [
-       8.965,
-       46.995
-      ],
-      [
-       8.403,
-       46.995
-      ],
-      [
-       8.403,
-       46.525
-      ]
-     ]
-    ]
-   },
+   "geometry": null,
    "properties": {
     "title": "CH159 (prj) Waldabstandslinien",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "oereb:ch159_prj_waldabstandslinien",
     "offerings": [

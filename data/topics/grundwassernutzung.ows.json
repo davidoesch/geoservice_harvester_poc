@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Grundwassernutzung",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 8 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Grundwasserwärmenutzungspotenzial",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Bund (geo.admin.ch)",
     "layer": "ch.bfe.grundwasserwaermenutzungspotential",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Grundwassernutzungen",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_afu_gwn",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Grundwassernutzung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Bern",
     "layer": "GWN_GWN_VW_16802",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Grundwasser Bohrungen mit Ausbau",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "grundwasser_bohrungen_mit_ausbau",
     "offerings": [
@@ -247,7 +247,7 @@
    },
    "properties": {
     "title": "Grundwassernutzung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Basel-Stadt",
     "layer": "Grundwassernutzung",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Grundwasservorkommen mit Stockwerkbau",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.grundwasservorkommen-grundwasserleiter-stockwerkbau",
     "offerings": [
@@ -327,11 +327,11 @@
        47.081
       ],
       [
-       8.032,
+       8.076,
        47.081
       ],
       [
-       8.032,
+       8.076,
        47.502
       ],
       [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Sondierungen (Grundwasserbewirtschaftung)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.afu.wasserbewirtschaftung.sondierung",
     "offerings": [
@@ -397,7 +397,7 @@
    },
    "properties": {
     "title": "Grundwasserwärmenutzung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.a034c.waermenutzung.grundwasser",
     "offerings": [

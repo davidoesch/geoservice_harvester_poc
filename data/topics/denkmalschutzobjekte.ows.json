@@ -1,10 +1,10 @@
 {
  "type": "FeatureCollection",
- "id": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutz-einzelobjekte.ows.json",
+ "id": "https://davidoesch.github.io/geoservice_harvester_poc/data/topics/denkmalschutzobjekte.ows.json",
  "properties": {
   "lang": "de",
-  "title": "Denkmalschutz Einzelobjekte",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "title": "Denkmalschutzobjekte",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 4 providers",
   "links": {
    "profiles": [
@@ -17,39 +17,39 @@
  "features": [
   {
    "type": "Feature",
-   "id": "https://map.geo.gl.ch/ows/mainmap#ch.gl.society.denkmalschutzobjekte_punkte",
+   "id": "https://map.geo.gl.ch/ows/mainmap#ch.gl.society.denkmalschutz_schutzobjekte_flaechen",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
      [
       [
-       8.982,
-       46.866
+       8.88,
+       46.807
       ],
       [
-       9.186,
-       46.866
+       9.2,
+       46.807
       ],
       [
-       9.186,
-       47.148
+       9.2,
+       47.154
       ],
       [
-       8.982,
-       47.148
+       8.88,
+       47.154
       ],
       [
-       8.982,
-       46.866
+       8.88,
+       46.807
       ]
      ]
     ]
    },
    "properties": {
-    "title": "Denkmalschutz Einzelobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Denkmalschutz: Schutzobjekte (Flächenobjekte)",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Glarus",
-    "layer": "ch.gl.society.denkmalschutzobjekte_punkte",
+    "layer": "ch.gl.society.denkmalschutz_schutzobjekte_flaechen",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Objektschutz Flächenobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Objektschutz_Flaechenobjekte",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Denkmalschutzobjekte",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Schaffhausen",
     "layer": "sh.planung.denkmalpflege.denkmalschutz",
     "offerings": [
@@ -167,7 +167,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://wms.zh.ch/ArchDenkmalZHWMS#inv-umgebung",
+   "id": "https://wms.zh.ch/ArchDenkmalZHWMS#ArchDenkmalZHWMS",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -196,10 +196,10 @@
     ]
    },
    "properties": {
-    "title": "Denkmalschutzobjekte Umgebung",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "title": "Denkmalschutzobjekte",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "inv-umgebung",
+    "layer": "ArchDenkmalZHWMS",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",

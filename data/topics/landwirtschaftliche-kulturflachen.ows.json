@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Landwirtschaftliche Kulturflächen",
-  "updated": "2026-11-29T12:26:48+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 5 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Bewirtschaftung Nutzungsflächen Kulturen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "landwirtschaftliche_bewirtschaftung_nutzungsflaechen_kulturen",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Kulturflächen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Luzern",
     "layer": "8",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Landwirtschaftliche Kulturflächen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.alw.landwirtschaft_tierhaltung.landwirtschaftliche_kulturflaechen",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Landwirtschaft Kulturflächen",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "Landwirtschaft_Kulturflaechen",
     "offerings": [
@@ -217,7 +217,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0170_giszhpub_lw_nutzungsflaechen_2017_f",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0170_giszhpub_lw_kulturen_bwe_2026_f",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -246,10 +246,10 @@
     ]
    },
    "properties": {
-    "title": "Landwirtschaftliche Kulturflächen (2017) (170.2017)",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "title": "Landwirtschaftliche Kulturflächen (2026) (170.2026)",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0170_giszhpub_lw_nutzungsflaechen_2017_f",
+    "layer": "ms:ogd-0170_giszhpub_lw_kulturen_bwe_2026_f",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

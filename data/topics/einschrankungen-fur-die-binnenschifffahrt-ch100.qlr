@@ -25,7 +25,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2673994</xmin><ymin>1153088</ymin><xmax>2716094</xmax><ymax>1206011</ymax></extent>
+      <extent><xmin>2685944</xmin><ymin>1181263</ymin><xmax>2693812</xmax><ymax>1205508</ymax></extent>
       <id>geoharvester_einschrankungen-fur-die-binnenschifffahrt-ch100_2</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=gewaesser:ch100_einschraenkungen_binnenschifffahrt&amp;styles&amp;url=https://geo.ur.ch/wms</datasource>
       <layername>CH100 Einschränkungen Binnenschifffahrt (UR)</layername>

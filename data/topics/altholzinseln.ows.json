@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Altholzinseln",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Altholzinseln",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_aw_lvab_02",
     "offerings": [
@@ -67,7 +67,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://wms.geo.gr.ch/waldbiodiversitaet#WNO_Altholzhinseln_3240",
+   "id": "https://wms.geo.gr.ch/waldbiodiversitaet#WNO_Altholzinseln_3240",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -97,9 +97,9 @@
    },
    "properties": {
     "title": "3240 Altholzinseln",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Graubünden",
-    "layer": "WNO_Altholzhinseln_3240",
+    "layer": "WNO_Altholzinseln_3240",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Altholzinseln_SG",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "Altholzinseln_SG",
     "offerings": [

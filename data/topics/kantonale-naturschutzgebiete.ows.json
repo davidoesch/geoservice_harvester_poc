@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Kantonale Naturschutzgebiete",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 7 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Kantonale Naturschutzgebiete",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Bern",
     "layer": "Kantonale Naturschutzgebiete",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Naturschutzzonen aus der Grundnutzung kantonal",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Basel-Landschaft",
     "layer": "naturschutzzonen_aus_grundnutzung_kantonal",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "Kantonale Wildschutzgebiete",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Luzern",
     "layer": "0",
     "offerings": [
@@ -197,7 +197,7 @@
    },
    "properties": {
     "title": "Kantonale Naturschutzgebiete",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Schwyz",
     "layer": "ch.sz.anjf.anjf_kant_naturschutzgebiete",
     "offerings": [
@@ -223,31 +223,31 @@
     "coordinates": [
      [
       [
-       8.412,
-       46.531
+       8.457,
+       46.583
       ],
       [
-       8.952,
-       46.531
+       8.904,
+       46.583
       ],
       [
-       8.952,
-       46.989
+       8.904,
+       46.985
       ],
       [
-       8.412,
-       46.989
+       8.457,
+       46.985
       ],
       [
-       8.412,
-       46.531
+       8.457,
+       46.583
       ]
      ]
     ]
    },
    "properties": {
     "title": "Kantonales Inventar der Natur- und Landschaftsschutzobjekte (Punkt)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "raumplanung:ur062_kantonales_inventar_natur_landschaft_punkte",
     "offerings": [
@@ -297,7 +297,7 @@
    },
    "properties": {
     "title": "Naturschutzgebiete kantonal",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_naturschutzgebiete_kantonal",
     "offerings": [
@@ -347,7 +347,7 @@
    },
    "properties": {
     "title": "Landschaftsschutzgebiet (kantonaler Richtplan) (371.8)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
     "layer": "ms:ogd-0371_giszhpub_wep10_pg_laschutz_f",
     "offerings": [

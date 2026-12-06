@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Einschränkungen für die Binnenschifffahrt (CH100)",
-  "updated": "2026-11-20T16:05:37+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 3 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Einschränkungen für die Binnenschifffahrt (CH100)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Nidwalden",
     "layer": "ch.nw.binnenschifffahrt",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Einschränkungen für die Binnenschifffahrt (CH100)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Obwalden",
     "layer": "ch.ow.binnenschifffahrt",
     "offerings": [
@@ -123,31 +123,31 @@
     "coordinates": [
      [
       [
-       8.403,
-       46.525
+       8.564,
+       46.777
       ],
       [
-       8.965,
-       46.525
+       8.672,
+       46.777
       ],
       [
-       8.965,
-       46.995
+       8.672,
+       46.994
       ],
       [
-       8.403,
-       46.995
+       8.564,
+       46.994
       ],
       [
-       8.403,
-       46.525
+       8.564,
+       46.777
       ]
      ]
     ]
    },
    "properties": {
     "title": "CH100 Einschränkungen Binnenschifffahrt",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Uri",
     "layer": "gewaesser:ch100_einschraenkungen_binnenschifffahrt",
     "offerings": [

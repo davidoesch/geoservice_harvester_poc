@@ -17,7 +17,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2721195</xmin><ymin>1220790</ymin><xmax>2767491</xmax><ymax>1263845</ymax></extent>
+      <extent><xmin>2721200</xmin><ymin>1205557</ymin><xmax>2767491</xmax><ymax>1263845</ymax></extent>
       <id>geoharvester_gemeindestrassenplan_1</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=Gemeindestrassenplan_projektiert&amp;styles&amp;url=https://services.geo.sg.ch/wss/service/SG00216_WMS/guest</datasource>
       <layername>Gemeindestrassenplan_projektiert (SG)</layername>

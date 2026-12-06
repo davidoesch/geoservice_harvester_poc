@@ -4,7 +4,7 @@
  "properties": {
   "lang": "de",
   "title": "Richtung des Oberflächenabflusses für grosse Massstäbe",
-  "updated": "2026-11-29T12:26:48+01:00",
+  "updated": "2026-12-06T09:33:09+01:00",
   "subtitle": "GeoHarvester topic: 2 providers",
   "links": {
    "profiles": [
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Richtung des Oberflächenabflusses für grosse Massstäbe",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Bern",
     "layer": "GKOAFR_GOAFD030_VW_32020",
     "offerings": [
@@ -67,7 +67,7 @@
   },
   {
    "type": "Feature",
-   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_12000_p",
+   "id": "https://maps.zh.ch/wfs/OGDZHWFS#ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_3000_p",
    "geometry": {
     "type": "Polygon",
     "coordinates": [
@@ -96,10 +96,10 @@
     ]
    },
    "properties": {
-    "title": "Fliessrichtung Oberflächenabfluss P300 für Massstab 1:12'000 (35.15)",
-    "updated": "2026-11-29T12:26:48+01:00",
+    "title": "Fliessrichtung Oberflächenabfluss P300 für Massstab 1:3'000 (35.13)",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
-    "layer": "ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_12000_p",
+    "layer": "ms:ogd-0035_awel_wb_ofa_fliessricht_t300_1_3000_p",
     "offerings": [
      {
       "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wfs",

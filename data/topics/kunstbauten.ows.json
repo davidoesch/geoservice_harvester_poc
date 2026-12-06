@@ -4,8 +4,8 @@
  "properties": {
   "lang": "de",
   "title": "Kunstbauten",
-  "updated": "2026-11-20T16:05:37+01:00",
-  "subtitle": "GeoHarvester topic: 9 providers",
+  "updated": "2026-12-06T09:33:09+01:00",
+  "subtitle": "GeoHarvester topic: 10 providers",
   "links": {
    "profiles": [
     {
@@ -47,7 +47,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Gemeinde Emmen",
     "layer": "Kunstbauten",
     "offerings": [
@@ -97,7 +97,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Stadt Zürich",
     "layer": "Kunstbauten",
     "offerings": [
@@ -147,7 +147,7 @@
    },
    "properties": {
     "title": "SISA: Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Aargau",
     "layer": "ch_ag_geo_atb_kuba",
     "offerings": [
@@ -159,6 +159,56 @@
         "method": "GET",
         "type": "application/xml",
         "href": "https://wms.geo.ag.ch/public/ows?SERVICE=WMS&REQUEST=GetCapabilities"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer#LIABE_KUBAUP_VW_48290",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       6.917,
+       46.4
+      ],
+      [
+       8.098,
+       46.4
+      ],
+      [
+       8.098,
+       47.306
+      ],
+      [
+       6.917,
+       47.306
+      ],
+      [
+       6.917,
+       46.4
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "title": "Kunstbauten, Bundesdarstellung",
+    "updated": "2026-12-06T09:33:09+01:00",
+    "publisher": "Kanton Bern",
+    "layer": "LIABE_KUBAUP_VW_48290",
+    "offerings": [
+     {
+      "code": "http://www.opengis.net/spec/owc-geojson/1.0/req/wms",
+      "operations": [
+       {
+        "code": "GetCapabilities",
+        "method": "GET",
+        "type": "application/xml",
+        "href": "https://www.geoservice.apps.be.ch/geoservice3/services/a42geo/of_farming01_de_ms_wms/MapServer/WMSServer?SERVICE=WMS&REQUEST=GetCapabilities"
        }
       ]
      }
@@ -197,7 +247,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Graubünden",
     "layer": "Kunstbauten",
     "offerings": [
@@ -247,7 +297,7 @@
    },
    "properties": {
     "title": "O_Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton St. Gallen",
     "layer": "O_Kunstbauten",
     "offerings": [
@@ -297,7 +347,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Solothurn",
     "layer": "ch.so.avt.kunstbauten",
     "offerings": [
@@ -347,7 +397,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Thurgau",
     "layer": "layer_kunstbauten",
     "offerings": [
@@ -397,7 +447,7 @@
    },
    "properties": {
     "title": "Kunstbauten",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zug",
     "layer": "zg_kunstbauten",
     "offerings": [
@@ -447,7 +497,7 @@
    },
    "properties": {
     "title": "Kunstbauten (OGD) (177.2)",
-    "updated": "2026-11-20T16:05:37+01:00",
+    "updated": "2026-12-06T09:33:09+01:00",
     "publisher": "Kanton Zürich",
     "layer": "ms:ogd-0177_giszhpub_tba_kunstbauten_p",
     "offerings": [

@@ -25,7 +25,7 @@
       <provider>wms</provider>
     </maplayer>
     <maplayer type="raster" hasScaleBasedVisibilityFlag="0" minScale="1e+08" maxScale="0" styleCategories="AllStyleCategories">
-      <extent><xmin>2713032</xmin><ymin>1194944</ymin><xmax>2713106</xmax><ymax>1195057</ymax></extent>
+      <extent><xmin>2485000</xmin><ymin>1075000</ymin><xmax>2834000</xmax><ymax>1296000</ymax></extent>
       <id>geoharvester_ch076a-prj-kantonale-planungszonen_2</id>
       <datasource>contextualWMSLegend=0&amp;crs=EPSG:2056&amp;dpiMode=7&amp;featureCount=10&amp;format=image/png&amp;layers=oereb:ch076a_prj_kantonale_planungszonen&amp;styles&amp;url=https://geo.ur.ch/wms</datasource>
       <layername>CH076A (prj) Kantonale Planungszonen (UR)</layername>
